@@ -1,0 +1,751 @@
+product_id,product_name,category,subcategory,brand,price,currency,inventory_quantity,product_status,launch_date
+P000001,Nike Running Model 1,Footwear,Running,Nike,1859.04,USD,275,ACTIVE,2024-08-16
+P000002,Nike Basketball Model 2,Footwear,Basketball,Nike,1698.2,USD,938,ACTIVE,2025-07-12
+P000003,New Balance Running Model 3,Footwear,Running,New Balance,1066.36,USD,55,ACTIVE,2024-04-05
+P000004,Adidas Basketball Model 4,Footwear,Basketball,Adidas,1273.27,USD,52,ACTIVE,2025-07-28
+P000005,New Balance Basketball Model 5,Footwear,Basketball,New Balance,1060.4,USD,484,ACTIVE,2025-08-26
+P000006,Nike Walking Model 6,Footwear,Walking,Nike,1901.83,USD,188,ACTIVE,2025-12-15
+P000007,Puma Training Model 7,Footwear,Training,Puma,709.11,USD,245,ACTIVE,2026-02-20
+P000008,Nike Walking Model 8,Footwear,Walking,Nike,250.0,USD,124,ACTIVE,2025-01-02
+P000009,New Balance Walking Model 9,Footwear,Walking,New Balance,676.0,USD,69,ACTIVE,2026-01-17
+P000010,New Balance Training Model 10,Footwear,Training,New Balance,329.56,USD,969,ACTIVE,2025-01-22
+P000011,New Balance Running Model 11,Footwear,Running,New Balance,747.07,USD,668,ACTIVE,2025-09-25
+P000012,New Balance Walking Model 12,Footwear,Walking,New Balance,496.87,USD,96,ACTIVE,2024-02-16
+P000013,Puma Basketball Model 13,Footwear,Basketball,Puma,2463.34,USD,900,ACTIVE,2024-08-26
+P000014,Under Armour Running Model 14,Footwear,Running,Under Armour,709.36,USD,675,ACTIVE,2026-05-04
+P000015,Adidas Walking Model 15,Footwear,Walking,Adidas,938.04,USD,239,ACTIVE,2025-11-17
+P000016,Nike Walking Model 16,Footwear,Walking,Nike,1530.63,USD,200,ACTIVE,2025-06-30
+P000017,Adidas Basketball Model 17,Footwear,Basketball,Adidas,1166.4,USD,301,ACTIVE,2025-10-17
+P000018,Puma Basketball Model 18,Footwear,Basketball,Puma,2110.26,USD,819,ACTIVE,2024-02-27
+P000019,Nike Basketball Model 19,Footwear,Basketball,Nike,2016.5,USD,435,ACTIVE,2024-10-01
+P000020,Adidas Running Model 20,Footwear,Running,Adidas,2284.57,USD,605,ACTIVE,2026-06-16
+P000021,Adidas Walking Model 21,Footwear,Walking,Adidas,1645.48,USD,430,ACTIVE,2025-10-20
+P000022,Adidas Training Model 22,Footwear,Training,Adidas,676.89,USD,277,ACTIVE,2026-02-01
+P000023,New Balance Walking Model 23,Footwear,Walking,New Balance,1082.51,USD,622,ACTIVE,2025-02-12
+P000024,Adidas Walking Model 24,Footwear,Walking,Adidas,2493.36,USD,166,ACTIVE,2025-06-05
+P000025,Nike Training Model 25,Footwear,Training,Nike,1894.33,USD,906,ACTIVE,2024-04-22
+P000026,Adidas Basketball Model 26,Footwear,Basketball,Adidas,1984.35,USD,457,ACTIVE,2025-09-02
+P000027,Under Armour Running Model 27,Footwear,Running,Under Armour,966.41,USD,504,ACTIVE,2025-06-25
+P000028,New Balance Walking Model 28,Footwear,Walking,New Balance,2154.72,USD,36,ACTIVE,2025-11-27
+P000029,New Balance Running Model 29,Footwear,Running,New Balance,1882.17,USD,812,ACTIVE,2025-10-18
+P000030,Nike Walking Model 30,Footwear,Walking,Nike,747.87,USD,186,ACTIVE,2025-04-09
+P000031,Puma Running Model 31,Footwear,Running,Puma,2430.27,USD,805,ACTIVE,2024-07-01
+P000032,Puma Running Model 32,Footwear,Running,Puma,2107.33,USD,544,ACTIVE,2025-09-15
+P000033,Adidas Basketball Model 33,Footwear,Basketball,Adidas,947.3,USD,190,ACTIVE,2025-07-06
+P000034,New Balance Running Model 34,Footwear,Running,New Balance,823.9,USD,44,ACTIVE,2024-04-24
+P000035,Puma Walking Model 35,Footwear,Walking,Puma,613.83,USD,271,ACTIVE,2026-06-18
+P000036,Nike Running Model 36,Footwear,Running,Nike,1835.12,USD,860,ACTIVE,2024-03-11
+P000037,Adidas Basketball Model 37,Footwear,Basketball,Adidas,1656.17,USD,994,ACTIVE,2025-07-16
+P000038,Puma Basketball Model 38,Footwear,Basketball,Puma,1328.62,USD,646,ACTIVE,2025-03-09
+P000039,New Balance Basketball Model 39,Footwear,Basketball,New Balance,1893.05,USD,731,ACTIVE,2024-07-24
+P000040,Under Armour Walking Model 40,Footwear,Walking,Under Armour,2487.96,USD,690,ACTIVE,2025-01-17
+P000041,New Balance Training Model 41,Footwear,Training,New Balance,1139.68,USD,278,ACTIVE,2024-08-18
+P000042,Puma Running Model 42,Footwear,Running,Puma,72.15,USD,592,ACTIVE,2024-08-23
+P000043,Nike Basketball Model 43,Footwear,Basketball,Nike,196.05,USD,671,ACTIVE,2024-03-01
+P000044,Nike Basketball Model 44,Footwear,Basketball,Nike,2265.43,USD,905,ACTIVE,2024-12-04
+P000045,New Balance Running Model 45,Footwear,Running,New Balance,610.24,USD,710,ACTIVE,2025-05-12
+P000046,New Balance Basketball Model 46,Footwear,Basketball,New Balance,348.12,USD,982,ACTIVE,2025-08-07
+P000047,Adidas Training Model 47,Footwear,Training,Adidas,1965.85,USD,851,ACTIVE,2025-02-20
+P000048,Nike Basketball Model 48,Footwear,Basketball,Nike,260.38,USD,466,ACTIVE,2024-12-28
+P000049,Under Armour Training Model 49,Footwear,Training,Under Armour,1178.21,USD,771,ACTIVE,2024-02-25
+P000050,Nike Running Model 50,Footwear,Running,Nike,1018.49,USD,372,ACTIVE,2026-03-30
+P000051,Adidas Running Model 51,Footwear,Running,Adidas,495.13,USD,574,ACTIVE,2025-04-04
+P000052,Under Armour Basketball Model 52,Footwear,Basketball,Under Armour,475.04,USD,498,ACTIVE,2024-09-12
+P000053,Under Armour Running Model 53,Footwear,Running,Under Armour,2023.89,USD,901,ACTIVE,2025-07-17
+P000054,Nike Running Model 54,Footwear,Running,Nike,1637.31,USD,578,ACTIVE,2026-05-06
+P000055,Nike Running Model 55,Footwear,Running,Nike,2317.38,USD,894,ACTIVE,2024-08-30
+P000056,Under Armour Basketball Model 56,Footwear,Basketball,Under Armour,1224.38,USD,243,ACTIVE,2026-06-04
+P000057,Nike Training Model 57,Footwear,Training,Nike,428.29,USD,27,ACTIVE,2025-02-03
+P000058,Under Armour Walking Model 58,Footwear,Walking,Under Armour,727.41,USD,738,ACTIVE,2026-01-18
+P000059,Adidas Training Model 59,Footwear,Training,Adidas,490.94,USD,247,ACTIVE,2024-02-29
+P000060,Puma Running Model 60,Footwear,Running,Puma,161.76,USD,623,ACTIVE,2025-05-03
+P000061,Nike Basketball Model 61,Footwear,Basketball,Nike,2402.72,USD,107,ACTIVE,2026-05-21
+P000062,Nike Basketball Model 62,Footwear,Basketball,Nike,1495.68,USD,716,ACTIVE,2026-06-01
+P000063,Under Armour Basketball Model 63,Footwear,Basketball,Under Armour,317.31,USD,936,ACTIVE,2025-08-06
+P000064,New Balance Basketball Model 64,Footwear,Basketball,New Balance,1494.4,USD,659,ACTIVE,2024-03-24
+P000065,New Balance Training Model 65,Footwear,Training,New Balance,1421.75,USD,348,ACTIVE,2024-09-24
+P000066,Puma Basketball Model 66,Footwear,Basketball,Puma,611.93,USD,430,ACTIVE,2024-05-14
+P000067,Under Armour Walking Model 67,Footwear,Walking,Under Armour,804.11,USD,794,ACTIVE,2024-03-15
+P000068,Under Armour Running Model 68,Footwear,Running,Under Armour,1560.46,USD,601,ACTIVE,2024-04-12
+P000069,New Balance Running Model 69,Footwear,Running,New Balance,548.61,USD,296,ACTIVE,2024-05-15
+P000070,Nike Walking Model 70,Footwear,Walking,Nike,2200.58,USD,403,ACTIVE,2024-10-18
+P000071,Under Armour Basketball Model 71,Footwear,Basketball,Under Armour,2087.68,USD,745,ACTIVE,2024-11-05
+P000072,New Balance Running Model 72,Footwear,Running,New Balance,762.45,USD,704,ACTIVE,2024-04-16
+P000073,Puma Basketball Model 73,Footwear,Basketball,Puma,306.25,USD,134,ACTIVE,2026-01-30
+P000074,Puma Basketball Model 74,Footwear,Basketball,Puma,718.75,USD,240,ACTIVE,2026-01-04
+P000075,Adidas Walking Model 75,Footwear,Walking,Adidas,1724.98,USD,898,ACTIVE,2024-09-27
+P000076,Puma Training Model 76,Footwear,Training,Puma,2265.22,USD,891,ACTIVE,2024-02-22
+P000077,Under Armour Running Model 77,Footwear,Running,Under Armour,2076.77,USD,70,ACTIVE,2024-01-04
+P000078,Adidas Walking Model 78,Footwear,Walking,Adidas,1600.03,USD,293,ACTIVE,2024-06-14
+P000079,New Balance Training Model 79,Footwear,Training,New Balance,1770.05,USD,599,ACTIVE,2024-01-10
+P000080,Nike Running Model 80,Footwear,Running,Nike,2363.72,USD,732,ACTIVE,2024-06-01
+P000081,Puma Running Model 81,Footwear,Running,Puma,1464.61,USD,176,ACTIVE,2025-03-16
+P000082,Nike Basketball Model 82,Footwear,Basketball,Nike,784.47,USD,945,ACTIVE,2026-03-26
+P000083,Puma Running Model 83,Footwear,Running,Puma,540.98,USD,280,ACTIVE,2025-11-13
+P000084,Puma Running Model 84,Footwear,Running,Puma,1954.68,USD,930,ACTIVE,2026-06-14
+P000085,New Balance Training Model 85,Footwear,Training,New Balance,1878.69,USD,972,ACTIVE,2024-08-30
+P000086,Adidas Basketball Model 86,Footwear,Basketball,Adidas,2205.9,USD,50,ACTIVE,2024-07-02
+P000087,Under Armour Walking Model 87,Footwear,Walking,Under Armour,2009.53,USD,909,ACTIVE,2026-01-22
+P000088,Puma Basketball Model 88,Footwear,Basketball,Puma,414.8,USD,743,ACTIVE,2024-04-20
+P000089,Nike Training Model 89,Footwear,Training,Nike,2149.3,USD,252,ACTIVE,2024-07-23
+P000090,Puma Training Model 90,Footwear,Training,Puma,776.86,USD,839,ACTIVE,2026-06-11
+P000091,Adidas Basketball Model 91,Footwear,Basketball,Adidas,78.68,USD,222,ACTIVE,2025-02-12
+P000092,Puma Walking Model 92,Footwear,Walking,Puma,2163.59,USD,816,ACTIVE,2024-10-12
+P000093,New Balance Walking Model 93,Footwear,Walking,New Balance,1011.19,USD,888,ACTIVE,2025-07-03
+P000094,Nike Walking Model 94,Footwear,Walking,Nike,306.04,USD,292,ACTIVE,2024-07-01
+P000095,Nike Walking Model 95,Footwear,Walking,Nike,288.83,USD,469,ACTIVE,2024-12-19
+P000096,Under Armour Walking Model 96,Footwear,Walking,Under Armour,1523.39,USD,548,ACTIVE,2024-04-28
+P000097,New Balance Training Model 97,Footwear,Training,New Balance,491.39,USD,70,ACTIVE,2025-12-26
+P000098,Nike Training Model 98,Footwear,Training,Nike,1309.39,USD,850,ACTIVE,2025-07-05
+P000099,Puma Basketball Model 99,Footwear,Basketball,Puma,1089.61,USD,996,ACTIVE,2025-11-11
+P000100,New Balance Walking Model 100,Footwear,Walking,New Balance,798.5,USD,893,ACTIVE,2024-05-07
+P000101,New Balance Walking Model 101,Footwear,Walking,New Balance,787.02,USD,443,ACTIVE,2024-11-30
+P000102,Puma Training Model 102,Footwear,Training,Puma,1394.93,USD,221,ACTIVE,2025-03-06
+P000103,Adidas Training Model 103,Footwear,Training,Adidas,1546.47,USD,333,ACTIVE,2025-02-19
+P000104,Puma Running Model 104,Footwear,Running,Puma,731.54,USD,465,ACTIVE,2026-03-15
+P000105,Under Armour Walking Model 105,Footwear,Walking,Under Armour,1115.62,USD,716,ACTIVE,2024-08-06
+P000106,Adidas Training Model 106,Footwear,Training,Adidas,1653.94,USD,315,ACTIVE,2025-06-11
+P000107,Nike Walking Model 107,Footwear,Walking,Nike,2049.68,USD,794,ACTIVE,2024-08-28
+P000108,Adidas Walking Model 108,Footwear,Walking,Adidas,2020.27,USD,175,ACTIVE,2024-01-26
+P000109,Adidas Running Model 109,Footwear,Running,Adidas,2460.15,USD,650,ACTIVE,2026-05-20
+P000110,Under Armour Running Model 110,Footwear,Running,Under Armour,1047.8,USD,669,ACTIVE,2025-08-12
+P000111,Under Armour Basketball Model 111,Footwear,Basketball,Under Armour,1246.05,USD,274,ACTIVE,2024-05-31
+P000112,Nike Running Model 112,Footwear,Running,Nike,1950.47,USD,249,ACTIVE,2024-06-29
+P000113,Nike Training Model 113,Footwear,Training,Nike,1402.36,USD,964,ACTIVE,2026-05-18
+P000114,Under Armour Running Model 114,Footwear,Running,Under Armour,350.67,USD,500,ACTIVE,2025-11-14
+P000115,Under Armour Walking Model 115,Footwear,Walking,Under Armour,1539.37,USD,761,ACTIVE,2025-05-31
+P000116,New Balance Training Model 116,Footwear,Training,New Balance,1125.86,USD,187,ACTIVE,2026-01-31
+P000117,Under Armour Training Model 117,Footwear,Training,Under Armour,662.79,USD,278,ACTIVE,2026-05-10
+P000118,New Balance Walking Model 118,Footwear,Walking,New Balance,1221.79,USD,269,ACTIVE,2024-10-08
+P000119,Nike Training Model 119,Footwear,Training,Nike,1789.58,USD,265,ACTIVE,2024-10-05
+P000120,Puma Walking Model 120,Footwear,Walking,Puma,2234.7,USD,107,ACTIVE,2024-05-21
+P000121,Adidas Basketball Model 121,Footwear,Basketball,Adidas,969.92,USD,181,ACTIVE,2025-12-24
+P000122,Nike Basketball Model 122,Footwear,Basketball,Nike,1048.86,USD,363,ACTIVE,2025-07-09
+P000123,Under Armour Training Model 123,Footwear,Training,Under Armour,174.41,USD,877,ACTIVE,2025-03-06
+P000124,New Balance Training Model 124,Footwear,Training,New Balance,2366.22,USD,45,ACTIVE,2026-05-27
+P000125,Under Armour Training Model 125,Footwear,Training,Under Armour,34.61,USD,385,ACTIVE,2024-11-01
+P000126,Under Armour Training Model 126,Footwear,Training,Under Armour,1354.78,USD,777,ACTIVE,2025-07-13
+P000127,Under Armour Basketball Model 127,Footwear,Basketball,Under Armour,564.16,USD,471,ACTIVE,2025-05-12
+P000128,Under Armour Running Model 128,Footwear,Running,Under Armour,853.59,USD,720,ACTIVE,2026-03-28
+P000129,Adidas Training Model 129,Footwear,Training,Adidas,2104.44,USD,966,ACTIVE,2024-05-10
+P000130,Under Armour Running Model 130,Footwear,Running,Under Armour,1487.88,USD,703,ACTIVE,2024-01-28
+P000131,Under Armour Running Model 131,Footwear,Running,Under Armour,356.52,USD,497,ACTIVE,2024-07-05
+P000132,Puma Running Model 132,Footwear,Running,Puma,960.17,USD,241,ACTIVE,2025-04-10
+P000133,Puma Walking Model 133,Footwear,Walking,Puma,1907.84,USD,413,ACTIVE,2024-10-11
+P000134,Puma Training Model 134,Footwear,Training,Puma,2090.57,USD,506,ACTIVE,2024-01-20
+P000135,Puma Running Model 135,Footwear,Running,Puma,576.06,USD,95,ACTIVE,2026-03-10
+P000136,Nike Running Model 136,Footwear,Running,Nike,2375.03,USD,229,ACTIVE,2026-05-09
+P000137,New Balance Running Model 137,Footwear,Running,New Balance,397.9,USD,154,ACTIVE,2025-04-29
+P000138,New Balance Running Model 138,Footwear,Running,New Balance,2370.43,USD,501,ACTIVE,2025-12-17
+P000139,Puma Walking Model 139,Footwear,Walking,Puma,436.11,USD,646,ACTIVE,2026-02-04
+P000140,Adidas Running Model 140,Footwear,Running,Adidas,2412.5,USD,135,ACTIVE,2025-08-15
+P000141,Puma Running Model 141,Footwear,Running,Puma,1447.97,USD,954,ACTIVE,2025-01-19
+P000142,Adidas Training Model 142,Footwear,Training,Adidas,208.46,USD,732,ACTIVE,2026-04-30
+P000143,Nike Basketball Model 143,Footwear,Basketball,Nike,1749.03,USD,333,ACTIVE,2026-05-20
+P000144,New Balance Running Model 144,Footwear,Running,New Balance,1960.93,USD,380,ACTIVE,2025-06-29
+P000145,Puma Training Model 145,Footwear,Training,Puma,191.0,USD,688,ACTIVE,2024-12-15
+P000146,Under Armour Running Model 146,Footwear,Running,Under Armour,2059.37,USD,133,ACTIVE,2025-03-19
+P000147,Under Armour Walking Model 147,Footwear,Walking,Under Armour,1774.12,USD,470,ACTIVE,2024-06-29
+P000148,New Balance Walking Model 148,Footwear,Walking,New Balance,2024.32,USD,576,ACTIVE,2026-03-04
+P000149,Under Armour Training Model 149,Footwear,Training,Under Armour,1100.21,USD,773,ACTIVE,2025-08-29
+P000150,Puma Walking Model 150,Footwear,Walking,Puma,2132.24,USD,875,ACTIVE,2024-03-29
+P000151,Under Armour T-Shirts Model 1,Apparel,T-Shirts,Under Armour,624.77,USD,500,ACTIVE,2025-08-06
+P000152,Puma Shorts Model 2,Apparel,Shorts,Puma,91.17,USD,896,ACTIVE,2024-11-28
+P000153,Under Armour Jackets Model 3,Apparel,Jackets,Under Armour,546.05,USD,841,ACTIVE,2024-09-21
+P000154,Puma T-Shirts Model 4,Apparel,T-Shirts,Puma,2203.18,USD,743,ACTIVE,2024-10-09
+P000155,Adidas Hoodies Model 5,Apparel,Hoodies,Adidas,232.31,USD,762,ACTIVE,2025-02-20
+P000156,Adidas Shorts Model 6,Apparel,Shorts,Adidas,1732.7,USD,686,ACTIVE,2025-12-29
+P000157,Under Armour Shorts Model 7,Apparel,Shorts,Under Armour,1986.46,USD,120,ACTIVE,2024-10-28
+P000158,Under Armour Jackets Model 8,Apparel,Jackets,Under Armour,1735.62,USD,338,ACTIVE,2025-11-10
+P000159,Under Armour T-Shirts Model 9,Apparel,T-Shirts,Under Armour,1392.6,USD,377,ACTIVE,2025-03-11
+P000160,Puma T-Shirts Model 10,Apparel,T-Shirts,Puma,1763.07,USD,302,ACTIVE,2024-11-09
+P000161,Adidas T-Shirts Model 11,Apparel,T-Shirts,Adidas,319.22,USD,222,ACTIVE,2024-11-19
+P000162,Adidas Hoodies Model 12,Apparel,Hoodies,Adidas,495.01,USD,781,ACTIVE,2025-05-10
+P000163,Puma T-Shirts Model 13,Apparel,T-Shirts,Puma,2451.66,USD,877,ACTIVE,2024-07-17
+P000164,Adidas T-Shirts Model 14,Apparel,T-Shirts,Adidas,914.98,USD,334,ACTIVE,2024-01-15
+P000165,Puma Jackets Model 15,Apparel,Jackets,Puma,132.87,USD,80,ACTIVE,2025-07-20
+P000166,Adidas T-Shirts Model 16,Apparel,T-Shirts,Adidas,1601.91,USD,795,ACTIVE,2025-05-17
+P000167,Nike Hoodies Model 17,Apparel,Hoodies,Nike,1443.67,USD,505,ACTIVE,2025-05-05
+P000168,Puma Shorts Model 18,Apparel,Shorts,Puma,477.21,USD,77,ACTIVE,2024-09-15
+P000169,Nike Shorts Model 19,Apparel,Shorts,Nike,2058.84,USD,435,ACTIVE,2025-05-18
+P000170,Nike Hoodies Model 20,Apparel,Hoodies,Nike,396.27,USD,855,ACTIVE,2025-07-30
+P000171,Nike T-Shirts Model 21,Apparel,T-Shirts,Nike,2484.91,USD,146,ACTIVE,2025-07-25
+P000172,Adidas Shorts Model 22,Apparel,Shorts,Adidas,1943.71,USD,414,ACTIVE,2025-04-06
+P000173,Puma Shorts Model 23,Apparel,Shorts,Puma,2153.2,USD,464,ACTIVE,2024-11-08
+P000174,Nike Hoodies Model 24,Apparel,Hoodies,Nike,2370.01,USD,237,ACTIVE,2025-10-02
+P000175,Puma Jackets Model 25,Apparel,Jackets,Puma,1657.85,USD,185,ACTIVE,2024-09-02
+P000176,Nike Jackets Model 26,Apparel,Jackets,Nike,408.19,USD,443,ACTIVE,2025-04-06
+P000177,Puma Shorts Model 27,Apparel,Shorts,Puma,100.94,USD,320,ACTIVE,2025-12-24
+P000178,Under Armour T-Shirts Model 28,Apparel,T-Shirts,Under Armour,196.52,USD,264,ACTIVE,2024-09-27
+P000179,Under Armour Jackets Model 29,Apparel,Jackets,Under Armour,304.64,USD,255,ACTIVE,2025-10-25
+P000180,Puma Jackets Model 30,Apparel,Jackets,Puma,2070.04,USD,98,ACTIVE,2024-03-02
+P000181,Puma Jackets Model 31,Apparel,Jackets,Puma,1495.7,USD,869,ACTIVE,2025-08-05
+P000182,Under Armour T-Shirts Model 32,Apparel,T-Shirts,Under Armour,328.39,USD,730,ACTIVE,2024-11-07
+P000183,Puma Shorts Model 33,Apparel,Shorts,Puma,1261.16,USD,530,ACTIVE,2025-03-24
+P000184,Nike Hoodies Model 34,Apparel,Hoodies,Nike,2225.76,USD,777,ACTIVE,2024-11-26
+P000185,Nike T-Shirts Model 35,Apparel,T-Shirts,Nike,246.48,USD,715,ACTIVE,2026-05-06
+P000186,Puma Hoodies Model 36,Apparel,Hoodies,Puma,1449.08,USD,806,ACTIVE,2026-02-13
+P000187,Under Armour Jackets Model 37,Apparel,Jackets,Under Armour,1307.02,USD,477,ACTIVE,2024-10-11
+P000188,Under Armour Jackets Model 38,Apparel,Jackets,Under Armour,1594.26,USD,528,ACTIVE,2024-04-03
+P000189,Puma Shorts Model 39,Apparel,Shorts,Puma,1032.69,USD,353,ACTIVE,2025-11-17
+P000190,Adidas Hoodies Model 40,Apparel,Hoodies,Adidas,837.9,USD,735,ACTIVE,2025-05-22
+P000191,Under Armour T-Shirts Model 41,Apparel,T-Shirts,Under Armour,2037.63,USD,588,ACTIVE,2024-02-07
+P000192,Nike Shorts Model 42,Apparel,Shorts,Nike,799.99,USD,356,ACTIVE,2024-04-28
+P000193,Nike Shorts Model 43,Apparel,Shorts,Nike,1650.99,USD,580,ACTIVE,2025-04-18
+P000194,Nike Shorts Model 44,Apparel,Shorts,Nike,485.19,USD,395,ACTIVE,2025-09-29
+P000195,Under Armour Shorts Model 45,Apparel,Shorts,Under Armour,1904.77,USD,233,ACTIVE,2024-09-30
+P000196,Puma Jackets Model 46,Apparel,Jackets,Puma,1106.52,USD,740,ACTIVE,2025-05-11
+P000197,Nike Hoodies Model 47,Apparel,Hoodies,Nike,2433.39,USD,648,ACTIVE,2026-03-29
+P000198,Adidas Jackets Model 48,Apparel,Jackets,Adidas,790.65,USD,39,ACTIVE,2025-07-19
+P000199,Nike Shorts Model 49,Apparel,Shorts,Nike,577.25,USD,886,ACTIVE,2024-04-26
+P000200,Nike Shorts Model 50,Apparel,Shorts,Nike,1626.31,USD,182,ACTIVE,2025-05-25
+P000201,Puma T-Shirts Model 51,Apparel,T-Shirts,Puma,1050.41,USD,519,ACTIVE,2025-04-28
+P000202,Under Armour Jackets Model 52,Apparel,Jackets,Under Armour,1387.13,USD,417,ACTIVE,2024-07-14
+P000203,Nike Jackets Model 53,Apparel,Jackets,Nike,705.08,USD,833,ACTIVE,2026-05-24
+P000204,Puma Shorts Model 54,Apparel,Shorts,Puma,2336.93,USD,544,ACTIVE,2024-09-30
+P000205,Puma Hoodies Model 55,Apparel,Hoodies,Puma,1820.6,USD,882,ACTIVE,2025-08-24
+P000206,Adidas Shorts Model 56,Apparel,Shorts,Adidas,1127.43,USD,520,ACTIVE,2024-12-19
+P000207,Under Armour T-Shirts Model 57,Apparel,T-Shirts,Under Armour,1149.24,USD,354,ACTIVE,2026-06-09
+P000208,Adidas Jackets Model 58,Apparel,Jackets,Adidas,1438.05,USD,264,ACTIVE,2026-05-26
+P000209,Nike Shorts Model 59,Apparel,Shorts,Nike,809.07,USD,509,ACTIVE,2025-12-23
+P000210,Under Armour Shorts Model 60,Apparel,Shorts,Under Armour,2471.26,USD,836,ACTIVE,2026-04-20
+P000211,Under Armour Jackets Model 61,Apparel,Jackets,Under Armour,2412.75,USD,154,ACTIVE,2025-05-29
+P000212,Nike T-Shirts Model 62,Apparel,T-Shirts,Nike,2187.98,USD,475,ACTIVE,2024-04-12
+P000213,Nike Shorts Model 63,Apparel,Shorts,Nike,1811.65,USD,444,ACTIVE,2026-06-10
+P000214,Nike Jackets Model 64,Apparel,Jackets,Nike,1184.33,USD,296,ACTIVE,2024-12-12
+P000215,Nike Shorts Model 65,Apparel,Shorts,Nike,2132.37,USD,897,ACTIVE,2025-11-21
+P000216,Puma Shorts Model 66,Apparel,Shorts,Puma,1574.45,USD,933,ACTIVE,2026-02-16
+P000217,Nike Shorts Model 67,Apparel,Shorts,Nike,1551.29,USD,265,ACTIVE,2025-10-08
+P000218,Adidas T-Shirts Model 68,Apparel,T-Shirts,Adidas,1871.97,USD,469,ACTIVE,2024-04-10
+P000219,Under Armour Hoodies Model 69,Apparel,Hoodies,Under Armour,432.57,USD,331,ACTIVE,2024-01-30
+P000220,Puma Hoodies Model 70,Apparel,Hoodies,Puma,1994.43,USD,325,ACTIVE,2025-01-02
+P000221,Under Armour T-Shirts Model 71,Apparel,T-Shirts,Under Armour,381.0,USD,568,ACTIVE,2025-02-25
+P000222,Adidas Jackets Model 72,Apparel,Jackets,Adidas,454.16,USD,649,ACTIVE,2026-06-10
+P000223,Adidas Shorts Model 73,Apparel,Shorts,Adidas,1254.2,USD,622,ACTIVE,2024-05-26
+P000224,Under Armour Jackets Model 74,Apparel,Jackets,Under Armour,1601.99,USD,495,ACTIVE,2024-09-18
+P000225,Under Armour Hoodies Model 75,Apparel,Hoodies,Under Armour,2254.99,USD,718,ACTIVE,2025-07-13
+P000226,Nike Jackets Model 76,Apparel,Jackets,Nike,1115.48,USD,378,ACTIVE,2025-08-24
+P000227,Under Armour T-Shirts Model 77,Apparel,T-Shirts,Under Armour,1731.97,USD,492,ACTIVE,2026-05-15
+P000228,Adidas T-Shirts Model 78,Apparel,T-Shirts,Adidas,2498.44,USD,898,ACTIVE,2025-05-09
+P000229,Adidas Hoodies Model 79,Apparel,Hoodies,Adidas,965.77,USD,392,ACTIVE,2025-08-11
+P000230,Puma T-Shirts Model 80,Apparel,T-Shirts,Puma,74.4,USD,874,ACTIVE,2025-11-05
+P000231,Puma Shorts Model 81,Apparel,Shorts,Puma,40.07,USD,910,ACTIVE,2025-12-03
+P000232,Under Armour Hoodies Model 82,Apparel,Hoodies,Under Armour,2085.43,USD,949,ACTIVE,2024-10-20
+P000233,Puma Jackets Model 83,Apparel,Jackets,Puma,563.12,USD,219,ACTIVE,2025-09-27
+P000234,Adidas T-Shirts Model 84,Apparel,T-Shirts,Adidas,1578.05,USD,950,ACTIVE,2025-10-04
+P000235,Puma Hoodies Model 85,Apparel,Hoodies,Puma,1975.74,USD,59,ACTIVE,2025-08-16
+P000236,Adidas T-Shirts Model 86,Apparel,T-Shirts,Adidas,243.52,USD,327,ACTIVE,2024-11-30
+P000237,Adidas Shorts Model 87,Apparel,Shorts,Adidas,517.96,USD,830,ACTIVE,2025-07-06
+P000238,Puma T-Shirts Model 88,Apparel,T-Shirts,Puma,2079.56,USD,288,ACTIVE,2026-04-24
+P000239,Puma Shorts Model 89,Apparel,Shorts,Puma,1871.46,USD,371,ACTIVE,2026-04-03
+P000240,Under Armour Hoodies Model 90,Apparel,Hoodies,Under Armour,2407.97,USD,169,ACTIVE,2026-02-11
+P000241,Under Armour Jackets Model 91,Apparel,Jackets,Under Armour,2418.82,USD,848,ACTIVE,2025-07-24
+P000242,Nike T-Shirts Model 92,Apparel,T-Shirts,Nike,1980.88,USD,39,ACTIVE,2024-09-27
+P000243,Under Armour Hoodies Model 93,Apparel,Hoodies,Under Armour,934.08,USD,791,ACTIVE,2025-11-19
+P000244,Under Armour T-Shirts Model 94,Apparel,T-Shirts,Under Armour,2059.58,USD,987,ACTIVE,2025-01-15
+P000245,Adidas Hoodies Model 95,Apparel,Hoodies,Adidas,1189.25,USD,659,ACTIVE,2025-07-28
+P000246,Adidas T-Shirts Model 96,Apparel,T-Shirts,Adidas,1626.17,USD,675,ACTIVE,2026-04-23
+P000247,Puma Shorts Model 97,Apparel,Shorts,Puma,1630.1,USD,144,ACTIVE,2024-05-23
+P000248,Nike Hoodies Model 98,Apparel,Hoodies,Nike,774.81,USD,529,ACTIVE,2024-04-28
+P000249,Adidas Hoodies Model 99,Apparel,Hoodies,Adidas,2220.39,USD,163,ACTIVE,2025-02-01
+P000250,Puma Shorts Model 100,Apparel,Shorts,Puma,1682.8,USD,785,ACTIVE,2025-12-14
+P000251,Adidas Shorts Model 101,Apparel,Shorts,Adidas,2215.82,USD,695,ACTIVE,2024-04-11
+P000252,Under Armour Shorts Model 102,Apparel,Shorts,Under Armour,2348.84,USD,311,ACTIVE,2024-02-03
+P000253,Adidas T-Shirts Model 103,Apparel,T-Shirts,Adidas,1119.58,USD,998,ACTIVE,2024-08-29
+P000254,Nike T-Shirts Model 104,Apparel,T-Shirts,Nike,2452.69,USD,401,ACTIVE,2025-07-11
+P000255,Nike T-Shirts Model 105,Apparel,T-Shirts,Nike,1007.38,USD,219,ACTIVE,2024-05-05
+P000256,Nike Shorts Model 106,Apparel,Shorts,Nike,1663.66,USD,682,ACTIVE,2025-10-16
+P000257,Nike Hoodies Model 107,Apparel,Hoodies,Nike,1971.24,USD,274,ACTIVE,2024-05-08
+P000258,Nike Jackets Model 108,Apparel,Jackets,Nike,2077.94,USD,592,ACTIVE,2024-07-31
+P000259,Adidas Jackets Model 109,Apparel,Jackets,Adidas,834.82,USD,176,ACTIVE,2026-03-18
+P000260,Puma Hoodies Model 110,Apparel,Hoodies,Puma,2148.84,USD,173,ACTIVE,2024-05-13
+P000261,Adidas T-Shirts Model 111,Apparel,T-Shirts,Adidas,292.61,USD,912,ACTIVE,2024-01-27
+P000262,Nike Jackets Model 112,Apparel,Jackets,Nike,908.43,USD,832,ACTIVE,2024-08-31
+P000263,Nike T-Shirts Model 113,Apparel,T-Shirts,Nike,452.12,USD,78,ACTIVE,2024-05-09
+P000264,Nike Shorts Model 114,Apparel,Shorts,Nike,1869.24,USD,512,ACTIVE,2025-04-04
+P000265,Nike T-Shirts Model 115,Apparel,T-Shirts,Nike,1140.96,USD,251,ACTIVE,2025-09-21
+P000266,Puma Hoodies Model 116,Apparel,Hoodies,Puma,1155.94,USD,56,ACTIVE,2024-03-03
+P000267,Under Armour Shorts Model 117,Apparel,Shorts,Under Armour,1077.15,USD,135,ACTIVE,2025-05-17
+P000268,Nike Shorts Model 118,Apparel,Shorts,Nike,2250.17,USD,354,ACTIVE,2025-09-14
+P000269,Nike Jackets Model 119,Apparel,Jackets,Nike,332.95,USD,664,ACTIVE,2025-10-10
+P000270,Under Armour T-Shirts Model 120,Apparel,T-Shirts,Under Armour,2486.67,USD,568,ACTIVE,2024-10-28
+P000271,Under Armour Shorts Model 121,Apparel,Shorts,Under Armour,265.95,USD,743,ACTIVE,2024-04-27
+P000272,Under Armour Jackets Model 122,Apparel,Jackets,Under Armour,1139.85,USD,258,ACTIVE,2025-02-27
+P000273,Under Armour T-Shirts Model 123,Apparel,T-Shirts,Under Armour,1008.84,USD,772,ACTIVE,2024-04-07
+P000274,Under Armour T-Shirts Model 124,Apparel,T-Shirts,Under Armour,795.05,USD,286,ACTIVE,2025-01-18
+P000275,Under Armour Jackets Model 125,Apparel,Jackets,Under Armour,186.48,USD,876,ACTIVE,2024-03-28
+P000276,Under Armour Hoodies Model 126,Apparel,Hoodies,Under Armour,259.47,USD,781,ACTIVE,2025-01-16
+P000277,Nike Jackets Model 127,Apparel,Jackets,Nike,1474.42,USD,600,ACTIVE,2025-07-29
+P000278,Nike T-Shirts Model 128,Apparel,T-Shirts,Nike,1038.8,USD,919,ACTIVE,2025-11-12
+P000279,Nike Shorts Model 129,Apparel,Shorts,Nike,2421.62,USD,639,ACTIVE,2024-11-15
+P000280,Nike T-Shirts Model 130,Apparel,T-Shirts,Nike,1453.23,USD,242,ACTIVE,2024-06-07
+P000281,Adidas Shorts Model 131,Apparel,Shorts,Adidas,2121.23,USD,383,ACTIVE,2026-05-15
+P000282,Nike T-Shirts Model 132,Apparel,T-Shirts,Nike,1911.25,USD,612,ACTIVE,2024-08-19
+P000283,Nike Shorts Model 133,Apparel,Shorts,Nike,1530.3,USD,698,ACTIVE,2026-04-29
+P000284,Nike T-Shirts Model 134,Apparel,T-Shirts,Nike,467.42,USD,744,ACTIVE,2026-02-19
+P000285,Puma T-Shirts Model 135,Apparel,T-Shirts,Puma,890.53,USD,210,ACTIVE,2026-06-09
+P000286,Under Armour Jackets Model 136,Apparel,Jackets,Under Armour,192.56,USD,783,ACTIVE,2025-10-10
+P000287,Nike Hoodies Model 137,Apparel,Hoodies,Nike,1870.35,USD,245,ACTIVE,2025-01-20
+P000288,Under Armour Shorts Model 138,Apparel,Shorts,Under Armour,865.41,USD,403,ACTIVE,2024-11-15
+P000289,Nike T-Shirts Model 139,Apparel,T-Shirts,Nike,2210.68,USD,184,ACTIVE,2024-06-10
+P000290,Nike Hoodies Model 140,Apparel,Hoodies,Nike,694.81,USD,702,ACTIVE,2025-03-10
+P000291,Under Armour Shorts Model 141,Apparel,Shorts,Under Armour,1047.17,USD,245,ACTIVE,2026-02-12
+P000292,Puma Hoodies Model 142,Apparel,Hoodies,Puma,1086.18,USD,315,ACTIVE,2025-11-25
+P000293,Puma Shorts Model 143,Apparel,Shorts,Puma,132.63,USD,429,ACTIVE,2025-09-05
+P000294,Nike Hoodies Model 144,Apparel,Hoodies,Nike,526.96,USD,993,ACTIVE,2024-08-04
+P000295,Puma Jackets Model 145,Apparel,Jackets,Puma,737.82,USD,147,ACTIVE,2024-01-08
+P000296,Under Armour Shorts Model 146,Apparel,Shorts,Under Armour,455.71,USD,414,ACTIVE,2025-06-29
+P000297,Puma Jackets Model 147,Apparel,Jackets,Puma,198.74,USD,907,ACTIVE,2026-01-29
+P000298,Under Armour Hoodies Model 148,Apparel,Hoodies,Under Armour,66.47,USD,968,ACTIVE,2024-03-20
+P000299,Under Armour T-Shirts Model 149,Apparel,T-Shirts,Under Armour,1442.02,USD,751,ACTIVE,2025-10-17
+P000300,Puma Shorts Model 150,Apparel,Shorts,Puma,305.62,USD,46,ACTIVE,2024-11-28
+P000301,Bose Phones Model 1,Electronics,Phones,Bose,2083.41,USD,966,ACTIVE,2025-01-05
+P000302,JBL Laptops Model 2,Electronics,Laptops,JBL,2114.31,USD,274,ACTIVE,2025-03-22
+P000303,Samsung Wearables Model 3,Electronics,Wearables,Samsung,1001.49,USD,342,ACTIVE,2026-02-02
+P000304,Dell Audio Model 4,Electronics,Audio,Dell,846.0,USD,197,ACTIVE,2024-03-19
+P000305,Dell Laptops Model 5,Electronics,Laptops,Dell,2266.68,USD,382,ACTIVE,2024-12-25
+P000306,Dell Phones Model 6,Electronics,Phones,Dell,274.95,USD,287,ACTIVE,2024-07-21
+P000307,Sony Phones Model 7,Electronics,Phones,Sony,1905.32,USD,696,ACTIVE,2024-03-18
+P000308,Bose Phones Model 8,Electronics,Phones,Bose,1170.59,USD,602,ACTIVE,2026-02-17
+P000309,HP Wearables Model 9,Electronics,Wearables,HP,2163.32,USD,667,ACTIVE,2024-11-19
+P000310,Bose Phones Model 10,Electronics,Phones,Bose,189.34,USD,477,ACTIVE,2025-10-08
+P000311,Lenovo Audio Model 11,Electronics,Audio,Lenovo,1486.71,USD,385,ACTIVE,2025-06-03
+P000312,Lenovo Laptops Model 12,Electronics,Laptops,Lenovo,1165.11,USD,63,ACTIVE,2024-02-28
+P000313,Lenovo Audio Model 13,Electronics,Audio,Lenovo,210.28,USD,909,ACTIVE,2026-05-25
+P000314,JBL Laptops Model 14,Electronics,Laptops,JBL,1167.51,USD,592,ACTIVE,2026-03-21
+P000315,Bose Laptops Model 15,Electronics,Laptops,Bose,2274.43,USD,610,ACTIVE,2025-10-29
+P000316,HP Phones Model 16,Electronics,Phones,HP,1520.4,USD,538,ACTIVE,2024-06-03
+P000317,Bose Laptops Model 17,Electronics,Laptops,Bose,276.67,USD,945,ACTIVE,2026-05-07
+P000318,Samsung Audio Model 18,Electronics,Audio,Samsung,1271.27,USD,201,ACTIVE,2024-02-10
+P000319,Bose Phones Model 19,Electronics,Phones,Bose,2477.64,USD,561,ACTIVE,2025-06-19
+P000320,HP Phones Model 20,Electronics,Phones,HP,944.66,USD,314,ACTIVE,2025-01-31
+P000321,HP Wearables Model 21,Electronics,Wearables,HP,1703.66,USD,78,ACTIVE,2026-03-19
+P000322,Samsung Audio Model 22,Electronics,Audio,Samsung,837.62,USD,596,ACTIVE,2025-11-25
+P000323,Lenovo Wearables Model 23,Electronics,Wearables,Lenovo,644.94,USD,897,ACTIVE,2025-11-03
+P000324,HP Phones Model 24,Electronics,Phones,HP,222.11,USD,704,ACTIVE,2024-05-24
+P000325,Lenovo Audio Model 25,Electronics,Audio,Lenovo,2419.88,USD,740,ACTIVE,2025-11-09
+P000326,Sony Wearables Model 26,Electronics,Wearables,Sony,1495.69,USD,985,ACTIVE,2024-03-27
+P000327,JBL Audio Model 27,Electronics,Audio,JBL,1615.85,USD,361,ACTIVE,2026-04-12
+P000328,Samsung Phones Model 28,Electronics,Phones,Samsung,1622.13,USD,458,ACTIVE,2025-06-04
+P000329,Apple Audio Model 29,Electronics,Audio,Apple,919.23,USD,209,ACTIVE,2024-08-07
+P000330,Bose Audio Model 30,Electronics,Audio,Bose,496.16,USD,165,ACTIVE,2024-06-07
+P000331,Lenovo Laptops Model 31,Electronics,Laptops,Lenovo,2114.17,USD,128,ACTIVE,2025-06-03
+P000332,HP Laptops Model 32,Electronics,Laptops,HP,2193.44,USD,657,ACTIVE,2024-05-14
+P000333,Sony Wearables Model 33,Electronics,Wearables,Sony,422.36,USD,876,ACTIVE,2025-12-10
+P000334,Bose Phones Model 34,Electronics,Phones,Bose,128.35,USD,398,ACTIVE,2025-11-23
+P000335,Bose Phones Model 35,Electronics,Phones,Bose,1534.27,USD,795,ACTIVE,2026-02-05
+P000336,Dell Wearables Model 36,Electronics,Wearables,Dell,1344.34,USD,341,ACTIVE,2026-04-08
+P000337,Dell Wearables Model 37,Electronics,Wearables,Dell,932.24,USD,994,ACTIVE,2025-08-07
+P000338,Bose Wearables Model 38,Electronics,Wearables,Bose,1928.2,USD,821,ACTIVE,2025-01-26
+P000339,Sony Wearables Model 39,Electronics,Wearables,Sony,2045.88,USD,845,ACTIVE,2025-09-11
+P000340,Lenovo Phones Model 40,Electronics,Phones,Lenovo,149.4,USD,517,ACTIVE,2026-06-14
+P000341,Samsung Audio Model 41,Electronics,Audio,Samsung,1784.26,USD,553,ACTIVE,2026-05-21
+P000342,Lenovo Laptops Model 42,Electronics,Laptops,Lenovo,228.0,USD,189,ACTIVE,2024-10-06
+P000343,Sony Wearables Model 43,Electronics,Wearables,Sony,2080.99,USD,118,ACTIVE,2024-08-15
+P000344,HP Wearables Model 44,Electronics,Wearables,HP,2327.56,USD,449,ACTIVE,2024-02-24
+P000345,HP Wearables Model 45,Electronics,Wearables,HP,604.72,USD,108,ACTIVE,2025-01-18
+P000346,Apple Phones Model 46,Electronics,Phones,Apple,810.33,USD,126,ACTIVE,2026-05-09
+P000347,Sony Audio Model 47,Electronics,Audio,Sony,361.24,USD,318,ACTIVE,2026-04-29
+P000348,Sony Wearables Model 48,Electronics,Wearables,Sony,1901.92,USD,505,ACTIVE,2025-04-04
+P000349,Samsung Laptops Model 49,Electronics,Laptops,Samsung,67.12,USD,245,ACTIVE,2026-05-05
+P000350,JBL Phones Model 50,Electronics,Phones,JBL,295.73,USD,320,ACTIVE,2024-08-31
+P000351,Samsung Audio Model 51,Electronics,Audio,Samsung,138.41,USD,454,ACTIVE,2025-10-16
+P000352,Samsung Wearables Model 52,Electronics,Wearables,Samsung,294.92,USD,951,ACTIVE,2025-05-26
+P000353,Dell Laptops Model 53,Electronics,Laptops,Dell,1801.98,USD,323,ACTIVE,2025-03-15
+P000354,HP Laptops Model 54,Electronics,Laptops,HP,616.59,USD,451,ACTIVE,2024-07-10
+P000355,HP Laptops Model 55,Electronics,Laptops,HP,187.83,USD,563,ACTIVE,2025-07-11
+P000356,JBL Laptops Model 56,Electronics,Laptops,JBL,2185.85,USD,69,ACTIVE,2025-10-12
+P000357,HP Wearables Model 57,Electronics,Wearables,HP,649.04,USD,41,ACTIVE,2024-12-31
+P000358,HP Laptops Model 58,Electronics,Laptops,HP,617.98,USD,697,ACTIVE,2025-10-05
+P000359,HP Laptops Model 59,Electronics,Laptops,HP,350.85,USD,385,ACTIVE,2025-07-13
+P000360,Sony Audio Model 60,Electronics,Audio,Sony,2079.34,USD,726,ACTIVE,2025-04-20
+P000361,Sony Wearables Model 61,Electronics,Wearables,Sony,2032.5,USD,89,ACTIVE,2026-01-03
+P000362,Apple Wearables Model 62,Electronics,Wearables,Apple,747.73,USD,69,ACTIVE,2026-03-21
+P000363,Apple Phones Model 63,Electronics,Phones,Apple,802.67,USD,342,ACTIVE,2025-06-11
+P000364,Bose Wearables Model 64,Electronics,Wearables,Bose,648.21,USD,796,ACTIVE,2025-10-24
+P000365,Lenovo Phones Model 65,Electronics,Phones,Lenovo,905.29,USD,824,ACTIVE,2024-02-18
+P000366,Lenovo Audio Model 66,Electronics,Audio,Lenovo,328.69,USD,401,ACTIVE,2025-03-23
+P000367,Bose Wearables Model 67,Electronics,Wearables,Bose,2238.69,USD,420,ACTIVE,2024-12-13
+P000368,Bose Phones Model 68,Electronics,Phones,Bose,1736.32,USD,401,ACTIVE,2026-03-27
+P000369,Samsung Audio Model 69,Electronics,Audio,Samsung,1823.15,USD,105,ACTIVE,2025-03-16
+P000370,Lenovo Phones Model 70,Electronics,Phones,Lenovo,816.59,USD,106,ACTIVE,2024-12-01
+P000371,Lenovo Audio Model 71,Electronics,Audio,Lenovo,1125.86,USD,759,ACTIVE,2025-03-12
+P000372,Bose Phones Model 72,Electronics,Phones,Bose,891.83,USD,68,ACTIVE,2026-01-14
+P000373,JBL Audio Model 73,Electronics,Audio,JBL,700.89,USD,835,ACTIVE,2024-02-28
+P000374,JBL Laptops Model 74,Electronics,Laptops,JBL,921.0,USD,845,ACTIVE,2026-02-06
+P000375,Apple Phones Model 75,Electronics,Phones,Apple,374.08,USD,647,ACTIVE,2025-11-25
+P000376,Apple Wearables Model 76,Electronics,Wearables,Apple,333.04,USD,266,ACTIVE,2026-03-08
+P000377,HP Audio Model 77,Electronics,Audio,HP,969.47,USD,605,ACTIVE,2024-02-03
+P000378,Bose Phones Model 78,Electronics,Phones,Bose,2373.07,USD,405,ACTIVE,2025-03-30
+P000379,Sony Laptops Model 79,Electronics,Laptops,Sony,1333.05,USD,432,ACTIVE,2024-11-17
+P000380,Dell Audio Model 80,Electronics,Audio,Dell,2402.08,USD,51,ACTIVE,2026-01-23
+P000381,Bose Phones Model 81,Electronics,Phones,Bose,1304.0,USD,960,ACTIVE,2025-07-29
+P000382,Lenovo Laptops Model 82,Electronics,Laptops,Lenovo,1941.9,USD,745,ACTIVE,2025-04-01
+P000383,Lenovo Phones Model 83,Electronics,Phones,Lenovo,1741.06,USD,527,ACTIVE,2024-07-23
+P000384,Sony Laptops Model 84,Electronics,Laptops,Sony,2135.0,USD,487,ACTIVE,2024-06-25
+P000385,Samsung Wearables Model 85,Electronics,Wearables,Samsung,2030.06,USD,890,ACTIVE,2024-11-23
+P000386,Samsung Audio Model 86,Electronics,Audio,Samsung,1383.98,USD,322,ACTIVE,2024-11-03
+P000387,Sony Phones Model 87,Electronics,Phones,Sony,1988.36,USD,545,ACTIVE,2024-08-17
+P000388,Dell Laptops Model 88,Electronics,Laptops,Dell,1984.31,USD,267,ACTIVE,2026-03-20
+P000389,Apple Wearables Model 89,Electronics,Wearables,Apple,915.01,USD,611,ACTIVE,2025-01-12
+P000390,Sony Wearables Model 90,Electronics,Wearables,Sony,1537.62,USD,113,ACTIVE,2024-03-08
+P000391,JBL Audio Model 91,Electronics,Audio,JBL,2498.99,USD,761,ACTIVE,2025-05-05
+P000392,JBL Wearables Model 92,Electronics,Wearables,JBL,2061.87,USD,100,ACTIVE,2024-05-08
+P000393,Samsung Audio Model 93,Electronics,Audio,Samsung,1135.93,USD,721,ACTIVE,2025-06-13
+P000394,Sony Audio Model 94,Electronics,Audio,Sony,2197.33,USD,823,ACTIVE,2025-07-18
+P000395,Sony Phones Model 95,Electronics,Phones,Sony,1092.88,USD,957,ACTIVE,2026-06-08
+P000396,Samsung Laptops Model 96,Electronics,Laptops,Samsung,1304.88,USD,336,ACTIVE,2024-06-17
+P000397,HP Phones Model 97,Electronics,Phones,HP,2338.14,USD,255,ACTIVE,2024-12-20
+P000398,Samsung Audio Model 98,Electronics,Audio,Samsung,641.49,USD,675,ACTIVE,2025-07-18
+P000399,Sony Audio Model 99,Electronics,Audio,Sony,1570.05,USD,654,ACTIVE,2025-06-30
+P000400,Sony Laptops Model 100,Electronics,Laptops,Sony,1487.67,USD,619,ACTIVE,2024-06-06
+P000401,HP Phones Model 101,Electronics,Phones,HP,2109.46,USD,602,ACTIVE,2024-02-12
+P000402,Samsung Laptops Model 102,Electronics,Laptops,Samsung,132.74,USD,681,ACTIVE,2026-02-28
+P000403,Dell Audio Model 103,Electronics,Audio,Dell,1922.05,USD,451,ACTIVE,2025-09-24
+P000404,Bose Laptops Model 104,Electronics,Laptops,Bose,2224.7,USD,583,ACTIVE,2024-10-23
+P000405,Bose Audio Model 105,Electronics,Audio,Bose,627.29,USD,851,ACTIVE,2025-12-02
+P000406,Lenovo Wearables Model 106,Electronics,Wearables,Lenovo,1144.78,USD,730,ACTIVE,2024-03-02
+P000407,Bose Phones Model 107,Electronics,Phones,Bose,1050.73,USD,500,ACTIVE,2024-07-27
+P000408,Sony Audio Model 108,Electronics,Audio,Sony,795.19,USD,760,ACTIVE,2024-11-22
+P000409,JBL Audio Model 109,Electronics,Audio,JBL,344.29,USD,404,ACTIVE,2025-06-11
+P000410,HP Laptops Model 110,Electronics,Laptops,HP,619.5,USD,150,ACTIVE,2024-09-30
+P000411,Dell Wearables Model 111,Electronics,Wearables,Dell,369.37,USD,76,ACTIVE,2024-10-24
+P000412,JBL Wearables Model 112,Electronics,Wearables,JBL,635.7,USD,911,ACTIVE,2024-06-12
+P000413,HP Audio Model 113,Electronics,Audio,HP,490.78,USD,188,ACTIVE,2025-05-25
+P000414,Bose Wearables Model 114,Electronics,Wearables,Bose,2200.1,USD,534,ACTIVE,2024-01-24
+P000415,JBL Laptops Model 115,Electronics,Laptops,JBL,1273.49,USD,271,ACTIVE,2024-08-08
+P000416,Apple Audio Model 116,Electronics,Audio,Apple,145.33,USD,531,ACTIVE,2025-09-03
+P000417,Lenovo Wearables Model 117,Electronics,Wearables,Lenovo,1350.98,USD,892,ACTIVE,2024-04-20
+P000418,Sony Wearables Model 118,Electronics,Wearables,Sony,2208.48,USD,769,ACTIVE,2025-01-09
+P000419,HP Wearables Model 119,Electronics,Wearables,HP,132.19,USD,77,ACTIVE,2025-08-06
+P000420,HP Phones Model 120,Electronics,Phones,HP,1391.98,USD,100,ACTIVE,2025-01-30
+P000421,Fossil Watches Model 1,Accessories,Watches,Fossil,1915.71,USD,311,ACTIVE,2026-04-25
+P000422,Nike Watches Model 2,Accessories,Watches,Nike,339.08,USD,124,ACTIVE,2025-02-07
+P000423,Puma Caps Model 3,Accessories,Caps,Puma,1403.41,USD,399,ACTIVE,2026-02-12
+P000424,Adidas Backpacks Model 4,Accessories,Backpacks,Adidas,1514.1,USD,436,ACTIVE,2025-05-27
+P000425,Nike Backpacks Model 5,Accessories,Backpacks,Nike,116.5,USD,755,ACTIVE,2024-12-07
+P000426,Fossil Caps Model 6,Accessories,Caps,Fossil,389.36,USD,939,ACTIVE,2025-06-11
+P000427,Puma Backpacks Model 7,Accessories,Backpacks,Puma,2329.78,USD,351,ACTIVE,2024-06-15
+P000428,Puma Caps Model 8,Accessories,Caps,Puma,1492.43,USD,544,ACTIVE,2026-04-28
+P000429,Fossil Watches Model 9,Accessories,Watches,Fossil,1777.66,USD,331,ACTIVE,2025-05-01
+P000430,Puma Backpacks Model 10,Accessories,Backpacks,Puma,841.46,USD,137,ACTIVE,2025-03-02
+P000431,Puma Watches Model 11,Accessories,Watches,Puma,1995.94,USD,767,ACTIVE,2026-06-12
+P000432,Nike Watches Model 12,Accessories,Watches,Nike,1500.33,USD,296,ACTIVE,2025-11-02
+P000433,Adidas Watches Model 13,Accessories,Watches,Adidas,1809.06,USD,622,ACTIVE,2025-05-06
+P000434,Fossil Backpacks Model 14,Accessories,Backpacks,Fossil,386.47,USD,722,ACTIVE,2024-09-05
+P000435,Nike Backpacks Model 15,Accessories,Backpacks,Nike,493.14,USD,476,ACTIVE,2024-11-17
+P000436,Adidas Caps Model 16,Accessories,Caps,Adidas,1044.13,USD,233,ACTIVE,2025-02-24
+P000437,Fossil Watches Model 17,Accessories,Watches,Fossil,2184.58,USD,778,ACTIVE,2026-01-14
+P000438,Adidas Backpacks Model 18,Accessories,Backpacks,Adidas,1306.32,USD,599,ACTIVE,2024-11-28
+P000439,Fossil Watches Model 19,Accessories,Watches,Fossil,1323.17,USD,346,ACTIVE,2024-06-26
+P000440,Puma Caps Model 20,Accessories,Caps,Puma,1374.75,USD,717,ACTIVE,2026-03-01
+P000441,Puma Watches Model 21,Accessories,Watches,Puma,1532.98,USD,221,ACTIVE,2024-09-09
+P000442,Puma Caps Model 22,Accessories,Caps,Puma,577.66,USD,329,ACTIVE,2026-02-28
+P000443,Adidas Caps Model 23,Accessories,Caps,Adidas,1731.78,USD,525,ACTIVE,2024-11-20
+P000444,Puma Caps Model 24,Accessories,Caps,Puma,1410.0,USD,981,ACTIVE,2026-03-25
+P000445,Puma Watches Model 25,Accessories,Watches,Puma,733.71,USD,612,ACTIVE,2025-11-23
+P000446,Fossil Watches Model 26,Accessories,Watches,Fossil,2241.48,USD,429,ACTIVE,2026-04-18
+P000447,Adidas Caps Model 27,Accessories,Caps,Adidas,740.31,USD,319,ACTIVE,2026-01-01
+P000448,Puma Backpacks Model 28,Accessories,Backpacks,Puma,2311.53,USD,696,ACTIVE,2024-09-19
+P000449,Fossil Watches Model 29,Accessories,Watches,Fossil,550.68,USD,872,ACTIVE,2025-07-05
+P000450,Puma Caps Model 30,Accessories,Caps,Puma,360.43,USD,655,ACTIVE,2026-01-28
+P000451,Adidas Watches Model 31,Accessories,Watches,Adidas,621.29,USD,710,ACTIVE,2025-06-27
+P000452,Adidas Backpacks Model 32,Accessories,Backpacks,Adidas,150.17,USD,448,ACTIVE,2024-12-04
+P000453,Fossil Watches Model 33,Accessories,Watches,Fossil,269.34,USD,814,ACTIVE,2024-05-20
+P000454,Adidas Backpacks Model 34,Accessories,Backpacks,Adidas,1029.12,USD,982,ACTIVE,2026-06-18
+P000455,Fossil Caps Model 35,Accessories,Caps,Fossil,1633.33,USD,799,ACTIVE,2024-10-21
+P000456,Puma Caps Model 36,Accessories,Caps,Puma,1621.82,USD,954,ACTIVE,2026-02-26
+P000457,Adidas Backpacks Model 37,Accessories,Backpacks,Adidas,1347.17,USD,765,ACTIVE,2026-05-20
+P000458,Adidas Backpacks Model 38,Accessories,Backpacks,Adidas,1056.34,USD,882,ACTIVE,2024-06-29
+P000459,Fossil Backpacks Model 39,Accessories,Backpacks,Fossil,1974.13,USD,215,ACTIVE,2026-02-05
+P000460,Nike Caps Model 40,Accessories,Caps,Nike,42.97,USD,606,ACTIVE,2025-09-09
+P000461,Puma Backpacks Model 41,Accessories,Backpacks,Puma,725.7,USD,681,ACTIVE,2025-07-10
+P000462,Fossil Watches Model 42,Accessories,Watches,Fossil,2225.35,USD,162,ACTIVE,2026-05-21
+P000463,Fossil Watches Model 43,Accessories,Watches,Fossil,696.63,USD,853,ACTIVE,2024-04-25
+P000464,Adidas Caps Model 44,Accessories,Caps,Adidas,1833.17,USD,688,ACTIVE,2024-09-20
+P000465,Adidas Watches Model 45,Accessories,Watches,Adidas,54.92,USD,370,ACTIVE,2026-03-20
+P000466,Adidas Caps Model 46,Accessories,Caps,Adidas,455.22,USD,901,ACTIVE,2025-10-16
+P000467,Fossil Caps Model 47,Accessories,Caps,Fossil,1297.89,USD,113,ACTIVE,2025-02-14
+P000468,Nike Watches Model 48,Accessories,Watches,Nike,478.25,USD,168,ACTIVE,2025-05-03
+P000469,Adidas Caps Model 49,Accessories,Caps,Adidas,36.93,USD,417,ACTIVE,2024-08-29
+P000470,Puma Caps Model 50,Accessories,Caps,Puma,2386.0,USD,334,ACTIVE,2025-08-19
+P000471,Nike Watches Model 51,Accessories,Watches,Nike,668.64,USD,393,ACTIVE,2025-12-10
+P000472,Nike Backpacks Model 52,Accessories,Backpacks,Nike,1676.1,USD,501,ACTIVE,2024-11-10
+P000473,Fossil Backpacks Model 53,Accessories,Backpacks,Fossil,1721.45,USD,970,ACTIVE,2025-12-21
+P000474,Nike Caps Model 54,Accessories,Caps,Nike,1603.99,USD,988,ACTIVE,2024-10-29
+P000475,Adidas Caps Model 55,Accessories,Caps,Adidas,563.43,USD,161,ACTIVE,2025-05-04
+P000476,Fossil Backpacks Model 56,Accessories,Backpacks,Fossil,1874.37,USD,645,ACTIVE,2025-01-17
+P000477,Fossil Caps Model 57,Accessories,Caps,Fossil,1898.22,USD,846,ACTIVE,2025-11-11
+P000478,Adidas Backpacks Model 58,Accessories,Backpacks,Adidas,1707.24,USD,635,ACTIVE,2026-06-13
+P000479,Fossil Backpacks Model 59,Accessories,Backpacks,Fossil,1329.86,USD,395,ACTIVE,2024-03-20
+P000480,Nike Watches Model 60,Accessories,Watches,Nike,173.15,USD,585,ACTIVE,2025-06-01
+P000481,Adidas Backpacks Model 61,Accessories,Backpacks,Adidas,428.04,USD,899,ACTIVE,2025-06-16
+P000482,Nike Caps Model 62,Accessories,Caps,Nike,1707.12,USD,759,ACTIVE,2025-08-20
+P000483,Nike Caps Model 63,Accessories,Caps,Nike,2249.24,USD,481,ACTIVE,2026-04-08
+P000484,Fossil Backpacks Model 64,Accessories,Backpacks,Fossil,347.21,USD,450,ACTIVE,2025-04-12
+P000485,Nike Watches Model 65,Accessories,Watches,Nike,1405.81,USD,713,ACTIVE,2026-04-06
+P000486,Nike Caps Model 66,Accessories,Caps,Nike,1001.94,USD,861,ACTIVE,2024-01-04
+P000487,Adidas Watches Model 67,Accessories,Watches,Adidas,1454.2,USD,71,ACTIVE,2025-03-09
+P000488,Nike Caps Model 68,Accessories,Caps,Nike,1362.08,USD,86,ACTIVE,2024-03-11
+P000489,Nike Caps Model 69,Accessories,Caps,Nike,731.97,USD,209,ACTIVE,2026-02-26
+P000490,Fossil Backpacks Model 70,Accessories,Backpacks,Fossil,948.65,USD,937,ACTIVE,2025-01-26
+P000491,Fossil Caps Model 71,Accessories,Caps,Fossil,951.59,USD,724,ACTIVE,2025-11-08
+P000492,Adidas Watches Model 72,Accessories,Watches,Adidas,1640.75,USD,381,ACTIVE,2024-05-01
+P000493,Fossil Backpacks Model 73,Accessories,Backpacks,Fossil,1331.52,USD,770,ACTIVE,2024-08-16
+P000494,Nike Backpacks Model 74,Accessories,Backpacks,Nike,2446.65,USD,499,ACTIVE,2025-11-20
+P000495,Fossil Watches Model 75,Accessories,Watches,Fossil,1339.19,USD,868,ACTIVE,2024-08-23
+P000496,Fossil Backpacks Model 76,Accessories,Backpacks,Fossil,878.47,USD,307,ACTIVE,2024-07-12
+P000497,Nike Watches Model 77,Accessories,Watches,Nike,99.89,USD,701,ACTIVE,2025-03-05
+P000498,Nike Watches Model 78,Accessories,Watches,Nike,616.84,USD,93,ACTIVE,2024-04-13
+P000499,Nike Watches Model 79,Accessories,Watches,Nike,1127.16,USD,713,ACTIVE,2025-12-21
+P000500,Adidas Backpacks Model 80,Accessories,Backpacks,Adidas,1856.53,USD,436,ACTIVE,2025-03-25
+P000501,MRF Football Model 1,Sports Equipment,Football,MRF,1890.87,USD,819,ACTIVE,2024-02-27
+P000502,Cosco Football Model 2,Sports Equipment,Football,Cosco,600.71,USD,963,ACTIVE,2026-01-19
+P000503,Cosco Basketball Model 3,Sports Equipment,Basketball,Cosco,607.51,USD,922,ACTIVE,2024-05-26
+P000504,Nivia Football Model 4,Sports Equipment,Football,Nivia,765.23,USD,87,ACTIVE,2025-07-24
+P000505,Nivia Football Model 5,Sports Equipment,Football,Nivia,1398.5,USD,73,ACTIVE,2024-12-18
+P000506,Cosco Fitness Model 6,Sports Equipment,Fitness,Cosco,1746.83,USD,443,ACTIVE,2024-06-01
+P000507,Nivia Basketball Model 7,Sports Equipment,Basketball,Nivia,476.01,USD,575,ACTIVE,2025-04-29
+P000508,MRF Football Model 8,Sports Equipment,Football,MRF,765.82,USD,749,ACTIVE,2024-05-27
+P000509,SG Fitness Model 9,Sports Equipment,Fitness,SG,1414.71,USD,451,ACTIVE,2025-07-24
+P000510,Nivia Football Model 10,Sports Equipment,Football,Nivia,622.28,USD,233,ACTIVE,2024-12-04
+P000511,Nivia Cricket Model 11,Sports Equipment,Cricket,Nivia,2120.88,USD,119,ACTIVE,2025-07-02
+P000512,SG Football Model 12,Sports Equipment,Football,SG,685.77,USD,714,ACTIVE,2025-09-11
+P000513,SG Cricket Model 13,Sports Equipment,Cricket,SG,486.63,USD,804,ACTIVE,2025-08-24
+P000514,Nivia Football Model 14,Sports Equipment,Football,Nivia,538.03,USD,953,ACTIVE,2024-12-06
+P000515,SG Basketball Model 15,Sports Equipment,Basketball,SG,545.27,USD,219,ACTIVE,2026-01-29
+P000516,Nivia Cricket Model 16,Sports Equipment,Cricket,Nivia,2287.8,USD,737,ACTIVE,2025-09-10
+P000517,Nivia Football Model 17,Sports Equipment,Football,Nivia,2289.5,USD,590,ACTIVE,2024-11-25
+P000518,Nivia Basketball Model 18,Sports Equipment,Basketball,Nivia,1176.29,USD,689,ACTIVE,2025-01-02
+P000519,Cosco Basketball Model 19,Sports Equipment,Basketball,Cosco,911.91,USD,928,ACTIVE,2025-05-24
+P000520,SG Fitness Model 20,Sports Equipment,Fitness,SG,2010.98,USD,764,ACTIVE,2025-04-25
+P000521,MRF Basketball Model 21,Sports Equipment,Basketball,MRF,939.34,USD,448,ACTIVE,2024-02-16
+P000522,MRF Football Model 22,Sports Equipment,Football,MRF,60.22,USD,591,ACTIVE,2025-08-21
+P000523,Cosco Fitness Model 23,Sports Equipment,Fitness,Cosco,397.97,USD,362,ACTIVE,2024-08-23
+P000524,MRF Fitness Model 24,Sports Equipment,Fitness,MRF,1258.26,USD,695,ACTIVE,2025-12-02
+P000525,Cosco Basketball Model 25,Sports Equipment,Basketball,Cosco,1913.12,USD,525,ACTIVE,2026-01-10
+P000526,Nivia Fitness Model 26,Sports Equipment,Fitness,Nivia,437.21,USD,839,ACTIVE,2024-12-26
+P000527,MRF Football Model 27,Sports Equipment,Football,MRF,1806.37,USD,525,ACTIVE,2024-07-07
+P000528,SG Cricket Model 28,Sports Equipment,Cricket,SG,2100.88,USD,101,ACTIVE,2026-04-17
+P000529,SG Cricket Model 29,Sports Equipment,Cricket,SG,1042.72,USD,887,ACTIVE,2025-10-07
+P000530,SG Football Model 30,Sports Equipment,Football,SG,1773.77,USD,34,ACTIVE,2024-08-11
+P000531,Cosco Fitness Model 31,Sports Equipment,Fitness,Cosco,169.91,USD,678,ACTIVE,2025-11-13
+P000532,Nivia Fitness Model 32,Sports Equipment,Fitness,Nivia,59.0,USD,569,ACTIVE,2025-07-18
+P000533,SG Fitness Model 33,Sports Equipment,Fitness,SG,61.47,USD,764,ACTIVE,2024-10-08
+P000534,SG Basketball Model 34,Sports Equipment,Basketball,SG,1265.49,USD,739,ACTIVE,2025-11-21
+P000535,MRF Fitness Model 35,Sports Equipment,Fitness,MRF,285.39,USD,123,ACTIVE,2025-06-20
+P000536,MRF Football Model 36,Sports Equipment,Football,MRF,495.98,USD,564,ACTIVE,2024-09-15
+P000537,Cosco Basketball Model 37,Sports Equipment,Basketball,Cosco,1991.43,USD,105,ACTIVE,2025-01-17
+P000538,Nivia Fitness Model 38,Sports Equipment,Fitness,Nivia,1421.2,USD,738,ACTIVE,2024-08-19
+P000539,SG Basketball Model 39,Sports Equipment,Basketball,SG,1641.25,USD,903,ACTIVE,2025-10-27
+P000540,SG Cricket Model 40,Sports Equipment,Cricket,SG,1025.08,USD,411,ACTIVE,2025-07-19
+P000541,SG Fitness Model 41,Sports Equipment,Fitness,SG,1599.13,USD,744,ACTIVE,2024-06-24
+P000542,Nivia Cricket Model 42,Sports Equipment,Cricket,Nivia,2116.41,USD,685,ACTIVE,2026-03-14
+P000543,SG Basketball Model 43,Sports Equipment,Basketball,SG,2239.07,USD,966,ACTIVE,2024-02-13
+P000544,MRF Football Model 44,Sports Equipment,Football,MRF,2255.15,USD,733,ACTIVE,2025-08-03
+P000545,Cosco Fitness Model 45,Sports Equipment,Fitness,Cosco,135.46,USD,101,ACTIVE,2025-12-01
+P000546,SG Basketball Model 46,Sports Equipment,Basketball,SG,464.79,USD,895,ACTIVE,2024-11-18
+P000547,MRF Cricket Model 47,Sports Equipment,Cricket,MRF,1475.84,USD,795,ACTIVE,2026-04-20
+P000548,SG Fitness Model 48,Sports Equipment,Fitness,SG,762.2,USD,602,ACTIVE,2024-09-03
+P000549,Cosco Fitness Model 49,Sports Equipment,Fitness,Cosco,971.93,USD,782,ACTIVE,2024-05-23
+P000550,Cosco Cricket Model 50,Sports Equipment,Cricket,Cosco,153.16,USD,472,ACTIVE,2024-08-25
+P000551,Cosco Cricket Model 51,Sports Equipment,Cricket,Cosco,1520.81,USD,653,ACTIVE,2025-09-01
+P000552,Cosco Fitness Model 52,Sports Equipment,Fitness,Cosco,93.46,USD,304,ACTIVE,2026-03-13
+P000553,Nivia Fitness Model 53,Sports Equipment,Fitness,Nivia,585.77,USD,591,ACTIVE,2025-01-19
+P000554,MRF Fitness Model 54,Sports Equipment,Fitness,MRF,1705.63,USD,701,ACTIVE,2025-01-24
+P000555,Cosco Cricket Model 55,Sports Equipment,Cricket,Cosco,1999.17,USD,755,ACTIVE,2024-03-16
+P000556,Cosco Cricket Model 56,Sports Equipment,Cricket,Cosco,402.46,USD,753,ACTIVE,2026-03-13
+P000557,Nivia Football Model 57,Sports Equipment,Football,Nivia,805.35,USD,134,ACTIVE,2024-04-03
+P000558,Cosco Cricket Model 58,Sports Equipment,Cricket,Cosco,1122.93,USD,804,ACTIVE,2024-10-03
+P000559,MRF Cricket Model 59,Sports Equipment,Cricket,MRF,236.49,USD,466,ACTIVE,2025-04-04
+P000560,SG Fitness Model 60,Sports Equipment,Fitness,SG,85.12,USD,387,ACTIVE,2025-07-21
+P000561,Cosco Cricket Model 61,Sports Equipment,Cricket,Cosco,2162.01,USD,37,ACTIVE,2024-10-25
+P000562,Nivia Fitness Model 62,Sports Equipment,Fitness,Nivia,1952.33,USD,767,ACTIVE,2025-07-26
+P000563,MRF Football Model 63,Sports Equipment,Football,MRF,1719.57,USD,198,ACTIVE,2024-05-22
+P000564,Cosco Basketball Model 64,Sports Equipment,Basketball,Cosco,685.64,USD,174,ACTIVE,2024-03-05
+P000565,Nivia Football Model 65,Sports Equipment,Football,Nivia,704.38,USD,331,ACTIVE,2025-05-10
+P000566,Cosco Cricket Model 66,Sports Equipment,Cricket,Cosco,644.21,USD,277,ACTIVE,2026-01-08
+P000567,MRF Fitness Model 67,Sports Equipment,Fitness,MRF,1155.49,USD,163,ACTIVE,2024-11-07
+P000568,Nivia Cricket Model 68,Sports Equipment,Cricket,Nivia,843.89,USD,660,ACTIVE,2025-01-24
+P000569,Nivia Basketball Model 69,Sports Equipment,Basketball,Nivia,850.14,USD,860,ACTIVE,2026-04-23
+P000570,Cosco Football Model 70,Sports Equipment,Football,Cosco,815.24,USD,995,ACTIVE,2025-12-12
+P000571,Philips Furniture Model 1,Home & Living,Furniture,Philips,799.16,USD,432,ACTIVE,2024-11-22
+P000572,Philips Lighting Model 2,Home & Living,Lighting,Philips,2420.04,USD,825,ACTIVE,2024-09-05
+P000573,Philips Lighting Model 3,Home & Living,Lighting,Philips,715.13,USD,829,ACTIVE,2025-02-06
+P000574,IKEA Lighting Model 4,Home & Living,Lighting,IKEA,2331.52,USD,229,ACTIVE,2025-08-29
+P000575,IKEA Kitchen Model 5,Home & Living,Kitchen,IKEA,1710.64,USD,588,ACTIVE,2024-01-28
+P000576,Philips Kitchen Model 6,Home & Living,Kitchen,Philips,2358.57,USD,239,ACTIVE,2025-03-24
+P000577,IKEA Lighting Model 7,Home & Living,Lighting,IKEA,2051.02,USD,839,ACTIVE,2026-03-25
+P000578,Philips Lighting Model 8,Home & Living,Lighting,Philips,365.15,USD,335,ACTIVE,2024-09-04
+P000579,IKEA Lighting Model 9,Home & Living,Lighting,IKEA,1793.78,USD,833,ACTIVE,2025-01-21
+P000580,Philips Furniture Model 10,Home & Living,Furniture,Philips,2476.93,USD,515,ACTIVE,2025-08-19
+P000581,Philips Lighting Model 11,Home & Living,Lighting,Philips,1368.23,USD,834,ACTIVE,2025-01-03
+P000582,IKEA Kitchen Model 12,Home & Living,Kitchen,IKEA,291.23,USD,279,ACTIVE,2025-11-04
+P000583,Philips Kitchen Model 13,Home & Living,Kitchen,Philips,432.51,USD,652,ACTIVE,2024-02-15
+P000584,Philips Kitchen Model 14,Home & Living,Kitchen,Philips,2417.68,USD,364,ACTIVE,2026-03-26
+P000585,IKEA Lighting Model 15,Home & Living,Lighting,IKEA,46.15,USD,289,ACTIVE,2024-08-15
+P000586,IKEA Kitchen Model 16,Home & Living,Kitchen,IKEA,1125.52,USD,425,ACTIVE,2025-04-19
+P000587,IKEA Kitchen Model 17,Home & Living,Kitchen,IKEA,875.51,USD,50,ACTIVE,2025-05-09
+P000588,Philips Furniture Model 18,Home & Living,Furniture,Philips,1051.61,USD,112,ACTIVE,2024-04-28
+P000589,IKEA Kitchen Model 19,Home & Living,Kitchen,IKEA,883.85,USD,376,ACTIVE,2025-04-11
+P000590,Philips Furniture Model 20,Home & Living,Furniture,Philips,883.77,USD,124,ACTIVE,2025-03-24
+P000591,Philips Kitchen Model 21,Home & Living,Kitchen,Philips,810.89,USD,332,ACTIVE,2024-02-15
+P000592,IKEA Kitchen Model 22,Home & Living,Kitchen,IKEA,76.0,USD,376,ACTIVE,2025-10-25
+P000593,IKEA Furniture Model 23,Home & Living,Furniture,IKEA,2326.2,USD,783,ACTIVE,2024-09-06
+P000594,IKEA Kitchen Model 24,Home & Living,Kitchen,IKEA,1388.73,USD,363,ACTIVE,2025-07-27
+P000595,Philips Lighting Model 25,Home & Living,Lighting,Philips,594.99,USD,439,ACTIVE,2025-10-06
+P000596,IKEA Furniture Model 26,Home & Living,Furniture,IKEA,1608.38,USD,467,ACTIVE,2025-02-09
+P000597,IKEA Furniture Model 27,Home & Living,Furniture,IKEA,1134.94,USD,464,ACTIVE,2025-02-02
+P000598,IKEA Furniture Model 28,Home & Living,Furniture,IKEA,530.34,USD,795,ACTIVE,2025-12-21
+P000599,IKEA Furniture Model 29,Home & Living,Furniture,IKEA,2002.76,USD,574,ACTIVE,2024-07-10
+P000600,Philips Lighting Model 30,Home & Living,Lighting,Philips,508.73,USD,141,ACTIVE,2024-09-25
+P000601,Philips Kitchen Model 31,Home & Living,Kitchen,Philips,1328.72,USD,679,ACTIVE,2024-11-16
+P000602,Philips Kitchen Model 32,Home & Living,Kitchen,Philips,1536.03,USD,626,ACTIVE,2024-04-26
+P000603,Philips Lighting Model 33,Home & Living,Lighting,Philips,2116.87,USD,657,ACTIVE,2024-06-25
+P000604,Philips Kitchen Model 34,Home & Living,Kitchen,Philips,2298.32,USD,629,ACTIVE,2024-03-27
+P000605,IKEA Kitchen Model 35,Home & Living,Kitchen,IKEA,796.69,USD,269,ACTIVE,2024-11-08
+P000606,IKEA Furniture Model 36,Home & Living,Furniture,IKEA,945.79,USD,169,ACTIVE,2025-06-07
+P000607,Philips Lighting Model 37,Home & Living,Lighting,Philips,1499.13,USD,613,ACTIVE,2025-01-27
+P000608,IKEA Lighting Model 38,Home & Living,Lighting,IKEA,1226.93,USD,575,ACTIVE,2025-12-11
+P000609,IKEA Kitchen Model 39,Home & Living,Kitchen,IKEA,1396.17,USD,526,ACTIVE,2024-10-22
+P000610,IKEA Furniture Model 40,Home & Living,Furniture,IKEA,800.15,USD,486,ACTIVE,2025-09-26
+P000611,Philips Furniture Model 41,Home & Living,Furniture,Philips,2380.56,USD,521,ACTIVE,2024-05-19
+P000612,Philips Furniture Model 42,Home & Living,Furniture,Philips,2410.29,USD,542,ACTIVE,2025-10-30
+P000613,Philips Lighting Model 43,Home & Living,Lighting,Philips,1718.04,USD,450,ACTIVE,2025-12-28
+P000614,Philips Lighting Model 44,Home & Living,Lighting,Philips,434.78,USD,603,ACTIVE,2024-02-01
+P000615,Philips Furniture Model 45,Home & Living,Furniture,Philips,101.07,USD,255,ACTIVE,2025-07-04
+P000616,IKEA Lighting Model 46,Home & Living,Lighting,IKEA,1956.23,USD,604,ACTIVE,2026-01-30
+P000617,IKEA Lighting Model 47,Home & Living,Lighting,IKEA,1440.32,USD,299,ACTIVE,2026-03-04
+P000618,Philips Kitchen Model 48,Home & Living,Kitchen,Philips,1364.26,USD,799,ACTIVE,2024-02-12
+P000619,Philips Kitchen Model 49,Home & Living,Kitchen,Philips,1374.95,USD,460,ACTIVE,2024-04-14
+P000620,IKEA Kitchen Model 50,Home & Living,Kitchen,IKEA,758.31,USD,58,ACTIVE,2025-04-05
+P000621,Philips Lighting Model 51,Home & Living,Lighting,Philips,2158.25,USD,114,ACTIVE,2025-03-25
+P000622,IKEA Furniture Model 52,Home & Living,Furniture,IKEA,540.49,USD,780,ACTIVE,2025-08-25
+P000623,Philips Kitchen Model 53,Home & Living,Kitchen,Philips,2155.39,USD,649,ACTIVE,2025-10-09
+P000624,IKEA Lighting Model 54,Home & Living,Lighting,IKEA,1548.04,USD,828,ACTIVE,2024-07-30
+P000625,IKEA Furniture Model 55,Home & Living,Furniture,IKEA,1433.77,USD,570,ACTIVE,2024-10-14
+P000626,IKEA Kitchen Model 56,Home & Living,Kitchen,IKEA,822.65,USD,745,ACTIVE,2024-10-26
+P000627,Philips Lighting Model 57,Home & Living,Lighting,Philips,2381.94,USD,551,ACTIVE,2025-11-26
+P000628,IKEA Furniture Model 58,Home & Living,Furniture,IKEA,2407.66,USD,829,ACTIVE,2025-02-25
+P000629,Philips Furniture Model 59,Home & Living,Furniture,Philips,2170.27,USD,154,ACTIVE,2025-12-19
+P000630,IKEA Furniture Model 60,Home & Living,Furniture,IKEA,382.67,USD,354,ACTIVE,2026-04-28
+P000631,Reebok Yoga Model 1,Health & Fitness,Yoga,Reebok,1233.85,USD,616,ACTIVE,2025-10-09
+P000632,Reebok Gym Equipment Model 2,Health & Fitness,Gym Equipment,Reebok,950.42,USD,102,ACTIVE,2025-10-10
+P000633,Reebok Yoga Model 3,Health & Fitness,Yoga,Reebok,1298.71,USD,309,ACTIVE,2025-12-12
+P000634,Reebok Gym Equipment Model 4,Health & Fitness,Gym Equipment,Reebok,2376.62,USD,360,ACTIVE,2025-08-18
+P000635,Decathlon Yoga Model 5,Health & Fitness,Yoga,Decathlon,1832.7,USD,494,ACTIVE,2025-10-12
+P000636,Decathlon Gym Equipment Model 6,Health & Fitness,Gym Equipment,Decathlon,1993.27,USD,432,ACTIVE,2024-08-11
+P000637,Decathlon Gym Equipment Model 7,Health & Fitness,Gym Equipment,Decathlon,1246.88,USD,355,ACTIVE,2026-04-28
+P000638,Reebok Gym Equipment Model 8,Health & Fitness,Gym Equipment,Reebok,1377.32,USD,158,ACTIVE,2025-08-02
+P000639,Reebok Gym Equipment Model 9,Health & Fitness,Gym Equipment,Reebok,2237.49,USD,805,ACTIVE,2024-02-19
+P000640,Decathlon Yoga Model 10,Health & Fitness,Yoga,Decathlon,1572.92,USD,881,ACTIVE,2025-04-15
+P000641,Decathlon Yoga Model 11,Health & Fitness,Yoga,Decathlon,2324.98,USD,186,ACTIVE,2025-03-27
+P000642,Decathlon Gym Equipment Model 12,Health & Fitness,Gym Equipment,Decathlon,2479.75,USD,463,ACTIVE,2024-07-26
+P000643,Reebok Yoga Model 13,Health & Fitness,Yoga,Reebok,414.25,USD,980,ACTIVE,2026-06-16
+P000644,Decathlon Gym Equipment Model 14,Health & Fitness,Gym Equipment,Decathlon,1643.37,USD,281,ACTIVE,2024-03-25
+P000645,Decathlon Gym Equipment Model 15,Health & Fitness,Gym Equipment,Decathlon,148.42,USD,665,ACTIVE,2024-11-08
+P000646,Reebok Yoga Model 16,Health & Fitness,Yoga,Reebok,1645.59,USD,745,ACTIVE,2024-04-07
+P000647,Decathlon Yoga Model 17,Health & Fitness,Yoga,Decathlon,1202.47,USD,160,ACTIVE,2025-08-30
+P000648,Reebok Yoga Model 18,Health & Fitness,Yoga,Reebok,43.02,USD,737,ACTIVE,2024-12-17
+P000649,Reebok Yoga Model 19,Health & Fitness,Yoga,Reebok,1741.19,USD,514,ACTIVE,2024-03-13
+P000650,Reebok Yoga Model 20,Health & Fitness,Yoga,Reebok,241.53,USD,850,ACTIVE,2024-04-14
+P000651,Reebok Yoga Model 21,Health & Fitness,Yoga,Reebok,931.54,USD,331,ACTIVE,2024-05-20
+P000652,Decathlon Gym Equipment Model 22,Health & Fitness,Gym Equipment,Decathlon,1611.1,USD,718,ACTIVE,2024-05-26
+P000653,Decathlon Yoga Model 23,Health & Fitness,Yoga,Decathlon,1533.58,USD,193,ACTIVE,2025-03-26
+P000654,Decathlon Gym Equipment Model 24,Health & Fitness,Gym Equipment,Decathlon,1577.63,USD,180,ACTIVE,2025-02-25
+P000655,Decathlon Gym Equipment Model 25,Health & Fitness,Gym Equipment,Decathlon,234.98,USD,127,ACTIVE,2024-05-23
+P000656,Reebok Yoga Model 26,Health & Fitness,Yoga,Reebok,891.8,USD,464,ACTIVE,2024-11-18
+P000657,Decathlon Yoga Model 27,Health & Fitness,Yoga,Decathlon,706.87,USD,111,ACTIVE,2024-09-11
+P000658,Decathlon Gym Equipment Model 28,Health & Fitness,Gym Equipment,Decathlon,2122.76,USD,699,ACTIVE,2026-06-15
+P000659,Decathlon Gym Equipment Model 29,Health & Fitness,Gym Equipment,Decathlon,1304.01,USD,546,ACTIVE,2024-07-12
+P000660,Reebok Gym Equipment Model 30,Health & Fitness,Gym Equipment,Reebok,1622.49,USD,827,ACTIVE,2026-03-23
+P000661,Reebok Yoga Model 31,Health & Fitness,Yoga,Reebok,976.99,USD,271,ACTIVE,2025-05-26
+P000662,Decathlon Yoga Model 32,Health & Fitness,Yoga,Decathlon,2467.46,USD,981,ACTIVE,2024-11-20
+P000663,Reebok Yoga Model 33,Health & Fitness,Yoga,Reebok,2154.81,USD,607,ACTIVE,2025-03-06
+P000664,Decathlon Gym Equipment Model 34,Health & Fitness,Gym Equipment,Decathlon,1911.55,USD,813,ACTIVE,2024-03-15
+P000665,Decathlon Yoga Model 35,Health & Fitness,Yoga,Decathlon,54.2,USD,245,ACTIVE,2024-02-10
+P000666,Reebok Yoga Model 36,Health & Fitness,Yoga,Reebok,1276.38,USD,668,ACTIVE,2025-12-30
+P000667,Reebok Gym Equipment Model 37,Health & Fitness,Gym Equipment,Reebok,1760.48,USD,109,ACTIVE,2025-10-17
+P000668,Reebok Yoga Model 38,Health & Fitness,Yoga,Reebok,227.31,USD,105,ACTIVE,2025-06-07
+P000669,Decathlon Yoga Model 39,Health & Fitness,Yoga,Decathlon,1350.24,USD,425,ACTIVE,2025-08-23
+P000670,Reebok Yoga Model 40,Health & Fitness,Yoga,Reebok,1752.71,USD,772,ACTIVE,2026-05-16
+P000671,Sony Consoles Model 1,Gaming,Consoles,Sony,626.3,USD,971,ACTIVE,2025-03-20
+P000672,Microsoft Consoles Model 2,Gaming,Consoles,Microsoft,1538.49,USD,81,ACTIVE,2024-11-12
+P000673,Sony Consoles Model 3,Gaming,Consoles,Sony,51.4,USD,165,ACTIVE,2025-12-19
+P000674,Sony Consoles Model 4,Gaming,Consoles,Sony,1251.09,USD,380,ACTIVE,2025-06-19
+P000675,Sony Accessories Model 5,Gaming,Accessories,Sony,942.23,USD,792,ACTIVE,2026-03-10
+P000676,Logitech Accessories Model 6,Gaming,Accessories,Logitech,2218.3,USD,814,ACTIVE,2024-01-31
+P000677,Microsoft Accessories Model 7,Gaming,Accessories,Microsoft,694.5,USD,90,ACTIVE,2024-09-26
+P000678,Microsoft Consoles Model 8,Gaming,Consoles,Microsoft,1148.88,USD,393,ACTIVE,2024-02-26
+P000679,Logitech Accessories Model 9,Gaming,Accessories,Logitech,433.86,USD,186,ACTIVE,2024-09-18
+P000680,Logitech Consoles Model 10,Gaming,Consoles,Logitech,1691.81,USD,143,ACTIVE,2024-08-21
+P000681,Sony Consoles Model 11,Gaming,Consoles,Sony,2149.54,USD,37,ACTIVE,2024-09-07
+P000682,Microsoft Consoles Model 12,Gaming,Consoles,Microsoft,922.65,USD,967,ACTIVE,2024-06-02
+P000683,Sony Consoles Model 13,Gaming,Consoles,Sony,1391.09,USD,960,ACTIVE,2026-01-01
+P000684,Sony Accessories Model 14,Gaming,Accessories,Sony,818.06,USD,451,ACTIVE,2026-01-07
+P000685,Microsoft Accessories Model 15,Gaming,Accessories,Microsoft,2068.46,USD,610,ACTIVE,2025-01-16
+P000686,Logitech Consoles Model 16,Gaming,Consoles,Logitech,1689.84,USD,78,ACTIVE,2024-07-02
+P000687,Logitech Consoles Model 17,Gaming,Consoles,Logitech,2453.9,USD,435,ACTIVE,2024-03-11
+P000688,Microsoft Accessories Model 18,Gaming,Accessories,Microsoft,1938.34,USD,343,ACTIVE,2024-12-01
+P000689,Logitech Consoles Model 19,Gaming,Consoles,Logitech,1152.72,USD,402,ACTIVE,2024-07-24
+P000690,Logitech Accessories Model 20,Gaming,Accessories,Logitech,1965.57,USD,782,ACTIVE,2025-09-29
+P000691,Microsoft Consoles Model 21,Gaming,Consoles,Microsoft,933.31,USD,530,ACTIVE,2026-03-02
+P000692,Logitech Consoles Model 22,Gaming,Consoles,Logitech,2253.09,USD,803,ACTIVE,2026-03-26
+P000693,Sony Consoles Model 23,Gaming,Consoles,Sony,35.81,USD,444,ACTIVE,2024-01-25
+P000694,Logitech Consoles Model 24,Gaming,Consoles,Logitech,879.12,USD,884,ACTIVE,2025-12-11
+P000695,Microsoft Consoles Model 25,Gaming,Consoles,Microsoft,23.62,USD,698,ACTIVE,2025-01-20
+P000696,Sony Accessories Model 26,Gaming,Accessories,Sony,528.87,USD,268,ACTIVE,2025-03-05
+P000697,Sony Accessories Model 27,Gaming,Accessories,Sony,2431.94,USD,170,ACTIVE,2025-12-29
+P000698,Sony Accessories Model 28,Gaming,Accessories,Sony,128.86,USD,262,ACTIVE,2026-05-15
+P000699,Logitech Accessories Model 29,Gaming,Accessories,Logitech,2241.02,USD,494,ACTIVE,2026-02-04
+P000700,Logitech Consoles Model 30,Gaming,Consoles,Logitech,257.02,USD,161,ACTIVE,2025-10-14
+P000701,Penguin Business Model 1,Books,Business,Penguin,1487.89,USD,88,ACTIVE,2025-03-21
+P000702,Penguin Fiction Model 2,Books,Fiction,Penguin,607.18,USD,292,ACTIVE,2026-05-21
+P000703,HarperCollins Business Model 3,Books,Business,HarperCollins,1757.79,USD,778,ACTIVE,2024-11-30
+P000704,HarperCollins Business Model 4,Books,Business,HarperCollins,694.44,USD,101,ACTIVE,2024-07-26
+P000705,Penguin Technology Model 5,Books,Technology,Penguin,405.41,USD,193,ACTIVE,2025-04-05
+P000706,HarperCollins Business Model 6,Books,Business,HarperCollins,1028.14,USD,573,ACTIVE,2025-01-01
+P000707,HarperCollins Technology Model 7,Books,Technology,HarperCollins,784.59,USD,296,ACTIVE,2026-05-22
+P000708,Penguin Technology Model 8,Books,Technology,Penguin,410.88,USD,727,ACTIVE,2024-11-07
+P000709,Penguin Fiction Model 9,Books,Fiction,Penguin,553.24,USD,902,ACTIVE,2024-12-01
+P000710,Penguin Technology Model 10,Books,Technology,Penguin,1783.66,USD,389,ACTIVE,2025-02-09
+P000711,Penguin Fiction Model 11,Books,Fiction,Penguin,1699.4,USD,291,ACTIVE,2026-04-19
+P000712,Penguin Technology Model 12,Books,Technology,Penguin,2381.19,USD,900,ACTIVE,2025-04-08
+P000713,Penguin Fiction Model 13,Books,Fiction,Penguin,254.91,USD,129,ACTIVE,2026-04-03
+P000714,Penguin Technology Model 14,Books,Technology,Penguin,49.64,USD,875,ACTIVE,2026-03-10
+P000715,Penguin Technology Model 15,Books,Technology,Penguin,511.36,USD,435,ACTIVE,2025-01-16
+P000716,Penguin Fiction Model 16,Books,Fiction,Penguin,1464.15,USD,290,ACTIVE,2026-04-12
+P000717,Penguin Technology Model 17,Books,Technology,Penguin,2492.95,USD,227,ACTIVE,2025-10-23
+P000718,Penguin Business Model 18,Books,Business,Penguin,248.1,USD,892,ACTIVE,2026-04-29
+P000719,Penguin Business Model 19,Books,Business,Penguin,125.88,USD,497,ACTIVE,2024-02-21
+P000720,HarperCollins Technology Model 20,Books,Technology,HarperCollins,2057.77,USD,429,ACTIVE,2025-05-23
+P000721,HarperCollins Technology Model 21,Books,Technology,HarperCollins,1714.36,USD,201,ACTIVE,2024-12-28
+P000722,Penguin Technology Model 22,Books,Technology,Penguin,701.94,USD,481,ACTIVE,2024-06-01
+P000723,Penguin Technology Model 23,Books,Technology,Penguin,1625.24,USD,535,ACTIVE,2025-02-25
+P000724,HarperCollins Fiction Model 24,Books,Fiction,HarperCollins,171.22,USD,311,ACTIVE,2025-01-27
+P000725,HarperCollins Technology Model 25,Books,Technology,HarperCollins,514.65,USD,930,ACTIVE,2026-03-27
+P000726,Google Smartphones Model 1,Mobile Devices,Smartphones,Google,2485.33,USD,581,ACTIVE,2026-03-24
+P000727,Samsung Smartphones Model 2,Mobile Devices,Smartphones,Samsung,1959.14,USD,392,ACTIVE,2025-05-06
+P000728,Samsung Tablets Model 3,Mobile Devices,Tablets,Samsung,2283.43,USD,539,ACTIVE,2024-11-25
+P000729,Samsung Tablets Model 4,Mobile Devices,Tablets,Samsung,465.93,USD,351,ACTIVE,2025-09-03
+P000730,Apple Smartphones Model 5,Mobile Devices,Smartphones,Apple,2241.49,USD,822,ACTIVE,2024-10-14
+P000731,Samsung Smartphones Model 6,Mobile Devices,Smartphones,Samsung,1332.98,USD,810,ACTIVE,2025-08-21
+P000732,Apple Smartphones Model 7,Mobile Devices,Smartphones,Apple,268.32,USD,697,ACTIVE,2024-09-03
+P000733,Google Tablets Model 8,Mobile Devices,Tablets,Google,2044.38,USD,964,ACTIVE,2026-01-24
+P000734,Apple Smartphones Model 9,Mobile Devices,Smartphones,Apple,1447.71,USD,841,ACTIVE,2025-02-01
+P000735,Apple Tablets Model 10,Mobile Devices,Tablets,Apple,456.72,USD,631,ACTIVE,2024-11-21
+P000736,Google Tablets Model 11,Mobile Devices,Tablets,Google,89.94,USD,742,ACTIVE,2024-12-26
+P000737,Google Smartphones Model 12,Mobile Devices,Smartphones,Google,2371.94,USD,881,ACTIVE,2026-04-09
+P000738,Google Tablets Model 13,Mobile Devices,Tablets,Google,786.44,USD,527,ACTIVE,2024-02-08
+P000739,Apple Smartphones Model 14,Mobile Devices,Smartphones,Apple,596.9,USD,249,ACTIVE,2024-01-21
+P000740,Apple Tablets Model 15,Mobile Devices,Tablets,Apple,842.69,USD,653,ACTIVE,2024-07-25
+P000741,Samsung Smartphones Model 16,Mobile Devices,Smartphones,Samsung,1798.0,USD,965,ACTIVE,2026-04-01
+P000742,Apple Tablets Model 17,Mobile Devices,Tablets,Apple,74.33,USD,625,ACTIVE,2025-12-22
+P000743,Apple Smartphones Model 18,Mobile Devices,Smartphones,Apple,2119.26,USD,906,ACTIVE,2025-01-08
+P000744,Samsung Smartphones Model 19,Mobile Devices,Smartphones,Samsung,1767.24,USD,703,ACTIVE,2025-02-09
+P000745,Samsung Smartphones Model 20,Mobile Devices,Smartphones,Samsung,768.37,USD,164,ACTIVE,2024-06-10
+P000746,Google Tablets Model 21,Mobile Devices,Tablets,Google,2402.43,USD,689,ACTIVE,2024-11-20
+P000747,Google Smartphones Model 22,Mobile Devices,Smartphones,Google,2422.47,USD,735,ACTIVE,2025-09-20
+P000748,Apple Tablets Model 23,Mobile Devices,Tablets,Apple,1670.51,USD,859,ACTIVE,2024-06-28
+P000749,Samsung Tablets Model 24,Mobile Devices,Tablets,Samsung,1840.3,USD,326,ACTIVE,2024-05-10
+P000750,Google Smartphones Model 25,Mobile Devices,Smartphones,Google,24.45,USD,743,ACTIVE,2025-08-09

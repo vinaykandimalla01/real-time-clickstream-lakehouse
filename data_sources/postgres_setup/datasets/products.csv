@@ -1,0 +1,751 @@
+product_id,product_name,base_price,stock_count,is_active
+P000001,Nike Running Model 1,1859.04,275,True
+P000002,Nike Basketball Model 2,1698.2,938,True
+P000003,New Balance Running Model 3,1066.36,55,True
+P000004,Adidas Basketball Model 4,1273.27,52,True
+P000005,New Balance Basketball Model 5,1060.4,484,True
+P000006,Nike Walking Model 6,1901.83,188,True
+P000007,Puma Training Model 7,709.11,245,True
+P000008,Nike Walking Model 8,250.0,124,True
+P000009,New Balance Walking Model 9,676.0,69,True
+P000010,New Balance Training Model 10,329.56,969,True
+P000011,New Balance Running Model 11,747.07,668,True
+P000012,New Balance Walking Model 12,496.87,96,True
+P000013,Puma Basketball Model 13,2463.34,900,True
+P000014,Under Armour Running Model 14,709.36,675,True
+P000015,Adidas Walking Model 15,938.04,239,True
+P000016,Nike Walking Model 16,1530.63,200,True
+P000017,Adidas Basketball Model 17,1166.4,301,True
+P000018,Puma Basketball Model 18,2110.26,819,True
+P000019,Nike Basketball Model 19,2016.5,435,True
+P000020,Adidas Running Model 20,2284.57,605,True
+P000021,Adidas Walking Model 21,1645.48,430,True
+P000022,Adidas Training Model 22,676.89,277,True
+P000023,New Balance Walking Model 23,1082.51,622,True
+P000024,Adidas Walking Model 24,2493.36,166,True
+P000025,Nike Training Model 25,1894.33,906,True
+P000026,Adidas Basketball Model 26,1984.35,457,True
+P000027,Under Armour Running Model 27,966.41,504,True
+P000028,New Balance Walking Model 28,2154.72,36,True
+P000029,New Balance Running Model 29,1882.17,812,True
+P000030,Nike Walking Model 30,747.87,186,True
+P000031,Puma Running Model 31,2430.27,805,True
+P000032,Puma Running Model 32,2107.33,544,True
+P000033,Adidas Basketball Model 33,947.3,190,True
+P000034,New Balance Running Model 34,823.9,44,True
+P000035,Puma Walking Model 35,613.83,271,True
+P000036,Nike Running Model 36,1835.12,860,True
+P000037,Adidas Basketball Model 37,1656.17,994,True
+P000038,Puma Basketball Model 38,1328.62,646,True
+P000039,New Balance Basketball Model 39,1893.05,731,True
+P000040,Under Armour Walking Model 40,2487.96,690,True
+P000041,New Balance Training Model 41,1139.68,278,True
+P000042,Puma Running Model 42,72.15,592,True
+P000043,Nike Basketball Model 43,196.05,671,True
+P000044,Nike Basketball Model 44,2265.43,905,True
+P000045,New Balance Running Model 45,610.24,710,True
+P000046,New Balance Basketball Model 46,348.12,982,True
+P000047,Adidas Training Model 47,1965.85,851,True
+P000048,Nike Basketball Model 48,260.38,466,True
+P000049,Under Armour Training Model 49,1178.21,771,True
+P000050,Nike Running Model 50,1018.49,372,True
+P000051,Adidas Running Model 51,495.13,574,True
+P000052,Under Armour Basketball Model 52,475.04,498,True
+P000053,Under Armour Running Model 53,2023.89,901,True
+P000054,Nike Running Model 54,1637.31,578,True
+P000055,Nike Running Model 55,2317.38,894,True
+P000056,Under Armour Basketball Model 56,1224.38,243,True
+P000057,Nike Training Model 57,428.29,27,True
+P000058,Under Armour Walking Model 58,727.41,738,True
+P000059,Adidas Training Model 59,490.94,247,True
+P000060,Puma Running Model 60,161.76,623,True
+P000061,Nike Basketball Model 61,2402.72,107,True
+P000062,Nike Basketball Model 62,1495.68,716,True
+P000063,Under Armour Basketball Model 63,317.31,936,True
+P000064,New Balance Basketball Model 64,1494.4,659,True
+P000065,New Balance Training Model 65,1421.75,348,True
+P000066,Puma Basketball Model 66,611.93,430,True
+P000067,Under Armour Walking Model 67,804.11,794,True
+P000068,Under Armour Running Model 68,1560.46,601,True
+P000069,New Balance Running Model 69,548.61,296,True
+P000070,Nike Walking Model 70,2200.58,403,True
+P000071,Under Armour Basketball Model 71,2087.68,745,True
+P000072,New Balance Running Model 72,762.45,704,True
+P000073,Puma Basketball Model 73,306.25,134,True
+P000074,Puma Basketball Model 74,718.75,240,True
+P000075,Adidas Walking Model 75,1724.98,898,True
+P000076,Puma Training Model 76,2265.22,891,True
+P000077,Under Armour Running Model 77,2076.77,70,True
+P000078,Adidas Walking Model 78,1600.03,293,True
+P000079,New Balance Training Model 79,1770.05,599,True
+P000080,Nike Running Model 80,2363.72,732,True
+P000081,Puma Running Model 81,1464.61,176,True
+P000082,Nike Basketball Model 82,784.47,945,True
+P000083,Puma Running Model 83,540.98,280,True
+P000084,Puma Running Model 84,1954.68,930,True
+P000085,New Balance Training Model 85,1878.69,972,True
+P000086,Adidas Basketball Model 86,2205.9,50,True
+P000087,Under Armour Walking Model 87,2009.53,909,True
+P000088,Puma Basketball Model 88,414.8,743,True
+P000089,Nike Training Model 89,2149.3,252,True
+P000090,Puma Training Model 90,776.86,839,True
+P000091,Adidas Basketball Model 91,78.68,222,True
+P000092,Puma Walking Model 92,2163.59,816,True
+P000093,New Balance Walking Model 93,1011.19,888,True
+P000094,Nike Walking Model 94,306.04,292,True
+P000095,Nike Walking Model 95,288.83,469,True
+P000096,Under Armour Walking Model 96,1523.39,548,True
+P000097,New Balance Training Model 97,491.39,70,True
+P000098,Nike Training Model 98,1309.39,850,True
+P000099,Puma Basketball Model 99,1089.61,996,True
+P000100,New Balance Walking Model 100,798.5,893,True
+P000101,New Balance Walking Model 101,787.02,443,True
+P000102,Puma Training Model 102,1394.93,221,True
+P000103,Adidas Training Model 103,1546.47,333,True
+P000104,Puma Running Model 104,731.54,465,True
+P000105,Under Armour Walking Model 105,1115.62,716,True
+P000106,Adidas Training Model 106,1653.94,315,True
+P000107,Nike Walking Model 107,2049.68,794,True
+P000108,Adidas Walking Model 108,2020.27,175,True
+P000109,Adidas Running Model 109,2460.15,650,True
+P000110,Under Armour Running Model 110,1047.8,669,True
+P000111,Under Armour Basketball Model 111,1246.05,274,True
+P000112,Nike Running Model 112,1950.47,249,True
+P000113,Nike Training Model 113,1402.36,964,True
+P000114,Under Armour Running Model 114,350.67,500,True
+P000115,Under Armour Walking Model 115,1539.37,761,True
+P000116,New Balance Training Model 116,1125.86,187,True
+P000117,Under Armour Training Model 117,662.79,278,True
+P000118,New Balance Walking Model 118,1221.79,269,True
+P000119,Nike Training Model 119,1789.58,265,True
+P000120,Puma Walking Model 120,2234.7,107,True
+P000121,Adidas Basketball Model 121,969.92,181,True
+P000122,Nike Basketball Model 122,1048.86,363,True
+P000123,Under Armour Training Model 123,174.41,877,True
+P000124,New Balance Training Model 124,2366.22,45,True
+P000125,Under Armour Training Model 125,34.61,385,True
+P000126,Under Armour Training Model 126,1354.78,777,True
+P000127,Under Armour Basketball Model 127,564.16,471,True
+P000128,Under Armour Running Model 128,853.59,720,True
+P000129,Adidas Training Model 129,2104.44,966,True
+P000130,Under Armour Running Model 130,1487.88,703,True
+P000131,Under Armour Running Model 131,356.52,497,True
+P000132,Puma Running Model 132,960.17,241,True
+P000133,Puma Walking Model 133,1907.84,413,True
+P000134,Puma Training Model 134,2090.57,506,True
+P000135,Puma Running Model 135,576.06,95,True
+P000136,Nike Running Model 136,2375.03,229,True
+P000137,New Balance Running Model 137,397.9,154,True
+P000138,New Balance Running Model 138,2370.43,501,True
+P000139,Puma Walking Model 139,436.11,646,True
+P000140,Adidas Running Model 140,2412.5,135,True
+P000141,Puma Running Model 141,1447.97,954,True
+P000142,Adidas Training Model 142,208.46,732,True
+P000143,Nike Basketball Model 143,1749.03,333,True
+P000144,New Balance Running Model 144,1960.93,380,True
+P000145,Puma Training Model 145,191.0,688,True
+P000146,Under Armour Running Model 146,2059.37,133,True
+P000147,Under Armour Walking Model 147,1774.12,470,True
+P000148,New Balance Walking Model 148,2024.32,576,True
+P000149,Under Armour Training Model 149,1100.21,773,True
+P000150,Puma Walking Model 150,2132.24,875,True
+P000151,Under Armour T-Shirts Model 1,624.77,500,True
+P000152,Puma Shorts Model 2,91.17,896,True
+P000153,Under Armour Jackets Model 3,546.05,841,True
+P000154,Puma T-Shirts Model 4,2203.18,743,True
+P000155,Adidas Hoodies Model 5,232.31,762,True
+P000156,Adidas Shorts Model 6,1732.7,686,True
+P000157,Under Armour Shorts Model 7,1986.46,120,True
+P000158,Under Armour Jackets Model 8,1735.62,338,True
+P000159,Under Armour T-Shirts Model 9,1392.6,377,True
+P000160,Puma T-Shirts Model 10,1763.07,302,True
+P000161,Adidas T-Shirts Model 11,319.22,222,True
+P000162,Adidas Hoodies Model 12,495.01,781,True
+P000163,Puma T-Shirts Model 13,2451.66,877,True
+P000164,Adidas T-Shirts Model 14,914.98,334,True
+P000165,Puma Jackets Model 15,132.87,80,True
+P000166,Adidas T-Shirts Model 16,1601.91,795,True
+P000167,Nike Hoodies Model 17,1443.67,505,True
+P000168,Puma Shorts Model 18,477.21,77,True
+P000169,Nike Shorts Model 19,2058.84,435,True
+P000170,Nike Hoodies Model 20,396.27,855,True
+P000171,Nike T-Shirts Model 21,2484.91,146,True
+P000172,Adidas Shorts Model 22,1943.71,414,True
+P000173,Puma Shorts Model 23,2153.2,464,True
+P000174,Nike Hoodies Model 24,2370.01,237,True
+P000175,Puma Jackets Model 25,1657.85,185,True
+P000176,Nike Jackets Model 26,408.19,443,True
+P000177,Puma Shorts Model 27,100.94,320,True
+P000178,Under Armour T-Shirts Model 28,196.52,264,True
+P000179,Under Armour Jackets Model 29,304.64,255,True
+P000180,Puma Jackets Model 30,2070.04,98,True
+P000181,Puma Jackets Model 31,1495.7,869,True
+P000182,Under Armour T-Shirts Model 32,328.39,730,True
+P000183,Puma Shorts Model 33,1261.16,530,True
+P000184,Nike Hoodies Model 34,2225.76,777,True
+P000185,Nike T-Shirts Model 35,246.48,715,True
+P000186,Puma Hoodies Model 36,1449.08,806,True
+P000187,Under Armour Jackets Model 37,1307.02,477,True
+P000188,Under Armour Jackets Model 38,1594.26,528,True
+P000189,Puma Shorts Model 39,1032.69,353,True
+P000190,Adidas Hoodies Model 40,837.9,735,True
+P000191,Under Armour T-Shirts Model 41,2037.63,588,True
+P000192,Nike Shorts Model 42,799.99,356,True
+P000193,Nike Shorts Model 43,1650.99,580,True
+P000194,Nike Shorts Model 44,485.19,395,True
+P000195,Under Armour Shorts Model 45,1904.77,233,True
+P000196,Puma Jackets Model 46,1106.52,740,True
+P000197,Nike Hoodies Model 47,2433.39,648,True
+P000198,Adidas Jackets Model 48,790.65,39,True
+P000199,Nike Shorts Model 49,577.25,886,True
+P000200,Nike Shorts Model 50,1626.31,182,True
+P000201,Puma T-Shirts Model 51,1050.41,519,True
+P000202,Under Armour Jackets Model 52,1387.13,417,True
+P000203,Nike Jackets Model 53,705.08,833,True
+P000204,Puma Shorts Model 54,2336.93,544,True
+P000205,Puma Hoodies Model 55,1820.6,882,True
+P000206,Adidas Shorts Model 56,1127.43,520,True
+P000207,Under Armour T-Shirts Model 57,1149.24,354,True
+P000208,Adidas Jackets Model 58,1438.05,264,True
+P000209,Nike Shorts Model 59,809.07,509,True
+P000210,Under Armour Shorts Model 60,2471.26,836,True
+P000211,Under Armour Jackets Model 61,2412.75,154,True
+P000212,Nike T-Shirts Model 62,2187.98,475,True
+P000213,Nike Shorts Model 63,1811.65,444,True
+P000214,Nike Jackets Model 64,1184.33,296,True
+P000215,Nike Shorts Model 65,2132.37,897,True
+P000216,Puma Shorts Model 66,1574.45,933,True
+P000217,Nike Shorts Model 67,1551.29,265,True
+P000218,Adidas T-Shirts Model 68,1871.97,469,True
+P000219,Under Armour Hoodies Model 69,432.57,331,True
+P000220,Puma Hoodies Model 70,1994.43,325,True
+P000221,Under Armour T-Shirts Model 71,381.0,568,True
+P000222,Adidas Jackets Model 72,454.16,649,True
+P000223,Adidas Shorts Model 73,1254.2,622,True
+P000224,Under Armour Jackets Model 74,1601.99,495,True
+P000225,Under Armour Hoodies Model 75,2254.99,718,True
+P000226,Nike Jackets Model 76,1115.48,378,True
+P000227,Under Armour T-Shirts Model 77,1731.97,492,True
+P000228,Adidas T-Shirts Model 78,2498.44,898,True
+P000229,Adidas Hoodies Model 79,965.77,392,True
+P000230,Puma T-Shirts Model 80,74.4,874,True
+P000231,Puma Shorts Model 81,40.07,910,True
+P000232,Under Armour Hoodies Model 82,2085.43,949,True
+P000233,Puma Jackets Model 83,563.12,219,True
+P000234,Adidas T-Shirts Model 84,1578.05,950,True
+P000235,Puma Hoodies Model 85,1975.74,59,True
+P000236,Adidas T-Shirts Model 86,243.52,327,True
+P000237,Adidas Shorts Model 87,517.96,830,True
+P000238,Puma T-Shirts Model 88,2079.56,288,True
+P000239,Puma Shorts Model 89,1871.46,371,True
+P000240,Under Armour Hoodies Model 90,2407.97,169,True
+P000241,Under Armour Jackets Model 91,2418.82,848,True
+P000242,Nike T-Shirts Model 92,1980.88,39,True
+P000243,Under Armour Hoodies Model 93,934.08,791,True
+P000244,Under Armour T-Shirts Model 94,2059.58,987,True
+P000245,Adidas Hoodies Model 95,1189.25,659,True
+P000246,Adidas T-Shirts Model 96,1626.17,675,True
+P000247,Puma Shorts Model 97,1630.1,144,True
+P000248,Nike Hoodies Model 98,774.81,529,True
+P000249,Adidas Hoodies Model 99,2220.39,163,True
+P000250,Puma Shorts Model 100,1682.8,785,True
+P000251,Adidas Shorts Model 101,2215.82,695,True
+P000252,Under Armour Shorts Model 102,2348.84,311,True
+P000253,Adidas T-Shirts Model 103,1119.58,998,True
+P000254,Nike T-Shirts Model 104,2452.69,401,True
+P000255,Nike T-Shirts Model 105,1007.38,219,True
+P000256,Nike Shorts Model 106,1663.66,682,True
+P000257,Nike Hoodies Model 107,1971.24,274,True
+P000258,Nike Jackets Model 108,2077.94,592,True
+P000259,Adidas Jackets Model 109,834.82,176,True
+P000260,Puma Hoodies Model 110,2148.84,173,True
+P000261,Adidas T-Shirts Model 111,292.61,912,True
+P000262,Nike Jackets Model 112,908.43,832,True
+P000263,Nike T-Shirts Model 113,452.12,78,True
+P000264,Nike Shorts Model 114,1869.24,512,True
+P000265,Nike T-Shirts Model 115,1140.96,251,True
+P000266,Puma Hoodies Model 116,1155.94,56,True
+P000267,Under Armour Shorts Model 117,1077.15,135,True
+P000268,Nike Shorts Model 118,2250.17,354,True
+P000269,Nike Jackets Model 119,332.95,664,True
+P000270,Under Armour T-Shirts Model 120,2486.67,568,True
+P000271,Under Armour Shorts Model 121,265.95,743,True
+P000272,Under Armour Jackets Model 122,1139.85,258,True
+P000273,Under Armour T-Shirts Model 123,1008.84,772,True
+P000274,Under Armour T-Shirts Model 124,795.05,286,True
+P000275,Under Armour Jackets Model 125,186.48,876,True
+P000276,Under Armour Hoodies Model 126,259.47,781,True
+P000277,Nike Jackets Model 127,1474.42,600,True
+P000278,Nike T-Shirts Model 128,1038.8,919,True
+P000279,Nike Shorts Model 129,2421.62,639,True
+P000280,Nike T-Shirts Model 130,1453.23,242,True
+P000281,Adidas Shorts Model 131,2121.23,383,True
+P000282,Nike T-Shirts Model 132,1911.25,612,True
+P000283,Nike Shorts Model 133,1530.3,698,True
+P000284,Nike T-Shirts Model 134,467.42,744,True
+P000285,Puma T-Shirts Model 135,890.53,210,True
+P000286,Under Armour Jackets Model 136,192.56,783,True
+P000287,Nike Hoodies Model 137,1870.35,245,True
+P000288,Under Armour Shorts Model 138,865.41,403,True
+P000289,Nike T-Shirts Model 139,2210.68,184,True
+P000290,Nike Hoodies Model 140,694.81,702,True
+P000291,Under Armour Shorts Model 141,1047.17,245,True
+P000292,Puma Hoodies Model 142,1086.18,315,True
+P000293,Puma Shorts Model 143,132.63,429,True
+P000294,Nike Hoodies Model 144,526.96,993,True
+P000295,Puma Jackets Model 145,737.82,147,True
+P000296,Under Armour Shorts Model 146,455.71,414,True
+P000297,Puma Jackets Model 147,198.74,907,True
+P000298,Under Armour Hoodies Model 148,66.47,968,True
+P000299,Under Armour T-Shirts Model 149,1442.02,751,True
+P000300,Puma Shorts Model 150,305.62,46,True
+P000301,Bose Phones Model 1,2083.41,966,True
+P000302,JBL Laptops Model 2,2114.31,274,True
+P000303,Samsung Wearables Model 3,1001.49,342,True
+P000304,Dell Audio Model 4,846.0,197,True
+P000305,Dell Laptops Model 5,2266.68,382,True
+P000306,Dell Phones Model 6,274.95,287,True
+P000307,Sony Phones Model 7,1905.32,696,True
+P000308,Bose Phones Model 8,1170.59,602,True
+P000309,HP Wearables Model 9,2163.32,667,True
+P000310,Bose Phones Model 10,189.34,477,True
+P000311,Lenovo Audio Model 11,1486.71,385,True
+P000312,Lenovo Laptops Model 12,1165.11,63,True
+P000313,Lenovo Audio Model 13,210.28,909,True
+P000314,JBL Laptops Model 14,1167.51,592,True
+P000315,Bose Laptops Model 15,2274.43,610,True
+P000316,HP Phones Model 16,1520.4,538,True
+P000317,Bose Laptops Model 17,276.67,945,True
+P000318,Samsung Audio Model 18,1271.27,201,True
+P000319,Bose Phones Model 19,2477.64,561,True
+P000320,HP Phones Model 20,944.66,314,True
+P000321,HP Wearables Model 21,1703.66,78,True
+P000322,Samsung Audio Model 22,837.62,596,True
+P000323,Lenovo Wearables Model 23,644.94,897,True
+P000324,HP Phones Model 24,222.11,704,True
+P000325,Lenovo Audio Model 25,2419.88,740,True
+P000326,Sony Wearables Model 26,1495.69,985,True
+P000327,JBL Audio Model 27,1615.85,361,True
+P000328,Samsung Phones Model 28,1622.13,458,True
+P000329,Apple Audio Model 29,919.23,209,True
+P000330,Bose Audio Model 30,496.16,165,True
+P000331,Lenovo Laptops Model 31,2114.17,128,True
+P000332,HP Laptops Model 32,2193.44,657,True
+P000333,Sony Wearables Model 33,422.36,876,True
+P000334,Bose Phones Model 34,128.35,398,True
+P000335,Bose Phones Model 35,1534.27,795,True
+P000336,Dell Wearables Model 36,1344.34,341,True
+P000337,Dell Wearables Model 37,932.24,994,True
+P000338,Bose Wearables Model 38,1928.2,821,True
+P000339,Sony Wearables Model 39,2045.88,845,True
+P000340,Lenovo Phones Model 40,149.4,517,True
+P000341,Samsung Audio Model 41,1784.26,553,True
+P000342,Lenovo Laptops Model 42,228.0,189,True
+P000343,Sony Wearables Model 43,2080.99,118,True
+P000344,HP Wearables Model 44,2327.56,449,True
+P000345,HP Wearables Model 45,604.72,108,True
+P000346,Apple Phones Model 46,810.33,126,True
+P000347,Sony Audio Model 47,361.24,318,True
+P000348,Sony Wearables Model 48,1901.92,505,True
+P000349,Samsung Laptops Model 49,67.12,245,True
+P000350,JBL Phones Model 50,295.73,320,True
+P000351,Samsung Audio Model 51,138.41,454,True
+P000352,Samsung Wearables Model 52,294.92,951,True
+P000353,Dell Laptops Model 53,1801.98,323,True
+P000354,HP Laptops Model 54,616.59,451,True
+P000355,HP Laptops Model 55,187.83,563,True
+P000356,JBL Laptops Model 56,2185.85,69,True
+P000357,HP Wearables Model 57,649.04,41,True
+P000358,HP Laptops Model 58,617.98,697,True
+P000359,HP Laptops Model 59,350.85,385,True
+P000360,Sony Audio Model 60,2079.34,726,True
+P000361,Sony Wearables Model 61,2032.5,89,True
+P000362,Apple Wearables Model 62,747.73,69,True
+P000363,Apple Phones Model 63,802.67,342,True
+P000364,Bose Wearables Model 64,648.21,796,True
+P000365,Lenovo Phones Model 65,905.29,824,True
+P000366,Lenovo Audio Model 66,328.69,401,True
+P000367,Bose Wearables Model 67,2238.69,420,True
+P000368,Bose Phones Model 68,1736.32,401,True
+P000369,Samsung Audio Model 69,1823.15,105,True
+P000370,Lenovo Phones Model 70,816.59,106,True
+P000371,Lenovo Audio Model 71,1125.86,759,True
+P000372,Bose Phones Model 72,891.83,68,True
+P000373,JBL Audio Model 73,700.89,835,True
+P000374,JBL Laptops Model 74,921.0,845,True
+P000375,Apple Phones Model 75,374.08,647,True
+P000376,Apple Wearables Model 76,333.04,266,True
+P000377,HP Audio Model 77,969.47,605,True
+P000378,Bose Phones Model 78,2373.07,405,True
+P000379,Sony Laptops Model 79,1333.05,432,True
+P000380,Dell Audio Model 80,2402.08,51,True
+P000381,Bose Phones Model 81,1304.0,960,True
+P000382,Lenovo Laptops Model 82,1941.9,745,True
+P000383,Lenovo Phones Model 83,1741.06,527,True
+P000384,Sony Laptops Model 84,2135.0,487,True
+P000385,Samsung Wearables Model 85,2030.06,890,True
+P000386,Samsung Audio Model 86,1383.98,322,True
+P000387,Sony Phones Model 87,1988.36,545,True
+P000388,Dell Laptops Model 88,1984.31,267,True
+P000389,Apple Wearables Model 89,915.01,611,True
+P000390,Sony Wearables Model 90,1537.62,113,True
+P000391,JBL Audio Model 91,2498.99,761,True
+P000392,JBL Wearables Model 92,2061.87,100,True
+P000393,Samsung Audio Model 93,1135.93,721,True
+P000394,Sony Audio Model 94,2197.33,823,True
+P000395,Sony Phones Model 95,1092.88,957,True
+P000396,Samsung Laptops Model 96,1304.88,336,True
+P000397,HP Phones Model 97,2338.14,255,True
+P000398,Samsung Audio Model 98,641.49,675,True
+P000399,Sony Audio Model 99,1570.05,654,True
+P000400,Sony Laptops Model 100,1487.67,619,True
+P000401,HP Phones Model 101,2109.46,602,True
+P000402,Samsung Laptops Model 102,132.74,681,True
+P000403,Dell Audio Model 103,1922.05,451,True
+P000404,Bose Laptops Model 104,2224.7,583,True
+P000405,Bose Audio Model 105,627.29,851,True
+P000406,Lenovo Wearables Model 106,1144.78,730,True
+P000407,Bose Phones Model 107,1050.73,500,True
+P000408,Sony Audio Model 108,795.19,760,True
+P000409,JBL Audio Model 109,344.29,404,True
+P000410,HP Laptops Model 110,619.5,150,True
+P000411,Dell Wearables Model 111,369.37,76,True
+P000412,JBL Wearables Model 112,635.7,911,True
+P000413,HP Audio Model 113,490.78,188,True
+P000414,Bose Wearables Model 114,2200.1,534,True
+P000415,JBL Laptops Model 115,1273.49,271,True
+P000416,Apple Audio Model 116,145.33,531,True
+P000417,Lenovo Wearables Model 117,1350.98,892,True
+P000418,Sony Wearables Model 118,2208.48,769,True
+P000419,HP Wearables Model 119,132.19,77,True
+P000420,HP Phones Model 120,1391.98,100,True
+P000421,Fossil Watches Model 1,1915.71,311,True
+P000422,Nike Watches Model 2,339.08,124,True
+P000423,Puma Caps Model 3,1403.41,399,True
+P000424,Adidas Backpacks Model 4,1514.1,436,True
+P000425,Nike Backpacks Model 5,116.5,755,True
+P000426,Fossil Caps Model 6,389.36,939,True
+P000427,Puma Backpacks Model 7,2329.78,351,True
+P000428,Puma Caps Model 8,1492.43,544,True
+P000429,Fossil Watches Model 9,1777.66,331,True
+P000430,Puma Backpacks Model 10,841.46,137,True
+P000431,Puma Watches Model 11,1995.94,767,True
+P000432,Nike Watches Model 12,1500.33,296,True
+P000433,Adidas Watches Model 13,1809.06,622,True
+P000434,Fossil Backpacks Model 14,386.47,722,True
+P000435,Nike Backpacks Model 15,493.14,476,True
+P000436,Adidas Caps Model 16,1044.13,233,True
+P000437,Fossil Watches Model 17,2184.58,778,True
+P000438,Adidas Backpacks Model 18,1306.32,599,True
+P000439,Fossil Watches Model 19,1323.17,346,True
+P000440,Puma Caps Model 20,1374.75,717,True
+P000441,Puma Watches Model 21,1532.98,221,True
+P000442,Puma Caps Model 22,577.66,329,True
+P000443,Adidas Caps Model 23,1731.78,525,True
+P000444,Puma Caps Model 24,1410.0,981,True
+P000445,Puma Watches Model 25,733.71,612,True
+P000446,Fossil Watches Model 26,2241.48,429,True
+P000447,Adidas Caps Model 27,740.31,319,True
+P000448,Puma Backpacks Model 28,2311.53,696,True
+P000449,Fossil Watches Model 29,550.68,872,True
+P000450,Puma Caps Model 30,360.43,655,True
+P000451,Adidas Watches Model 31,621.29,710,True
+P000452,Adidas Backpacks Model 32,150.17,448,True
+P000453,Fossil Watches Model 33,269.34,814,True
+P000454,Adidas Backpacks Model 34,1029.12,982,True
+P000455,Fossil Caps Model 35,1633.33,799,True
+P000456,Puma Caps Model 36,1621.82,954,True
+P000457,Adidas Backpacks Model 37,1347.17,765,True
+P000458,Adidas Backpacks Model 38,1056.34,882,True
+P000459,Fossil Backpacks Model 39,1974.13,215,True
+P000460,Nike Caps Model 40,42.97,606,True
+P000461,Puma Backpacks Model 41,725.7,681,True
+P000462,Fossil Watches Model 42,2225.35,162,True
+P000463,Fossil Watches Model 43,696.63,853,True
+P000464,Adidas Caps Model 44,1833.17,688,True
+P000465,Adidas Watches Model 45,54.92,370,True
+P000466,Adidas Caps Model 46,455.22,901,True
+P000467,Fossil Caps Model 47,1297.89,113,True
+P000468,Nike Watches Model 48,478.25,168,True
+P000469,Adidas Caps Model 49,36.93,417,True
+P000470,Puma Caps Model 50,2386.0,334,True
+P000471,Nike Watches Model 51,668.64,393,True
+P000472,Nike Backpacks Model 52,1676.1,501,True
+P000473,Fossil Backpacks Model 53,1721.45,970,True
+P000474,Nike Caps Model 54,1603.99,988,True
+P000475,Adidas Caps Model 55,563.43,161,True
+P000476,Fossil Backpacks Model 56,1874.37,645,True
+P000477,Fossil Caps Model 57,1898.22,846,True
+P000478,Adidas Backpacks Model 58,1707.24,635,True
+P000479,Fossil Backpacks Model 59,1329.86,395,True
+P000480,Nike Watches Model 60,173.15,585,True
+P000481,Adidas Backpacks Model 61,428.04,899,True
+P000482,Nike Caps Model 62,1707.12,759,True
+P000483,Nike Caps Model 63,2249.24,481,True
+P000484,Fossil Backpacks Model 64,347.21,450,True
+P000485,Nike Watches Model 65,1405.81,713,True
+P000486,Nike Caps Model 66,1001.94,861,True
+P000487,Adidas Watches Model 67,1454.2,71,True
+P000488,Nike Caps Model 68,1362.08,86,True
+P000489,Nike Caps Model 69,731.97,209,True
+P000490,Fossil Backpacks Model 70,948.65,937,True
+P000491,Fossil Caps Model 71,951.59,724,True
+P000492,Adidas Watches Model 72,1640.75,381,True
+P000493,Fossil Backpacks Model 73,1331.52,770,True
+P000494,Nike Backpacks Model 74,2446.65,499,True
+P000495,Fossil Watches Model 75,1339.19,868,True
+P000496,Fossil Backpacks Model 76,878.47,307,True
+P000497,Nike Watches Model 77,99.89,701,True
+P000498,Nike Watches Model 78,616.84,93,True
+P000499,Nike Watches Model 79,1127.16,713,True
+P000500,Adidas Backpacks Model 80,1856.53,436,True
+P000501,MRF Football Model 1,1890.87,819,True
+P000502,Cosco Football Model 2,600.71,963,True
+P000503,Cosco Basketball Model 3,607.51,922,True
+P000504,Nivia Football Model 4,765.23,87,True
+P000505,Nivia Football Model 5,1398.5,73,True
+P000506,Cosco Fitness Model 6,1746.83,443,True
+P000507,Nivia Basketball Model 7,476.01,575,True
+P000508,MRF Football Model 8,765.82,749,True
+P000509,SG Fitness Model 9,1414.71,451,True
+P000510,Nivia Football Model 10,622.28,233,True
+P000511,Nivia Cricket Model 11,2120.88,119,True
+P000512,SG Football Model 12,685.77,714,True
+P000513,SG Cricket Model 13,486.63,804,True
+P000514,Nivia Football Model 14,538.03,953,True
+P000515,SG Basketball Model 15,545.27,219,True
+P000516,Nivia Cricket Model 16,2287.8,737,True
+P000517,Nivia Football Model 17,2289.5,590,True
+P000518,Nivia Basketball Model 18,1176.29,689,True
+P000519,Cosco Basketball Model 19,911.91,928,True
+P000520,SG Fitness Model 20,2010.98,764,True
+P000521,MRF Basketball Model 21,939.34,448,True
+P000522,MRF Football Model 22,60.22,591,True
+P000523,Cosco Fitness Model 23,397.97,362,True
+P000524,MRF Fitness Model 24,1258.26,695,True
+P000525,Cosco Basketball Model 25,1913.12,525,True
+P000526,Nivia Fitness Model 26,437.21,839,True
+P000527,MRF Football Model 27,1806.37,525,True
+P000528,SG Cricket Model 28,2100.88,101,True
+P000529,SG Cricket Model 29,1042.72,887,True
+P000530,SG Football Model 30,1773.77,34,True
+P000531,Cosco Fitness Model 31,169.91,678,True
+P000532,Nivia Fitness Model 32,59.0,569,True
+P000533,SG Fitness Model 33,61.47,764,True
+P000534,SG Basketball Model 34,1265.49,739,True
+P000535,MRF Fitness Model 35,285.39,123,True
+P000536,MRF Football Model 36,495.98,564,True
+P000537,Cosco Basketball Model 37,1991.43,105,True
+P000538,Nivia Fitness Model 38,1421.2,738,True
+P000539,SG Basketball Model 39,1641.25,903,True
+P000540,SG Cricket Model 40,1025.08,411,True
+P000541,SG Fitness Model 41,1599.13,744,True
+P000542,Nivia Cricket Model 42,2116.41,685,True
+P000543,SG Basketball Model 43,2239.07,966,True
+P000544,MRF Football Model 44,2255.15,733,True
+P000545,Cosco Fitness Model 45,135.46,101,True
+P000546,SG Basketball Model 46,464.79,895,True
+P000547,MRF Cricket Model 47,1475.84,795,True
+P000548,SG Fitness Model 48,762.2,602,True
+P000549,Cosco Fitness Model 49,971.93,782,True
+P000550,Cosco Cricket Model 50,153.16,472,True
+P000551,Cosco Cricket Model 51,1520.81,653,True
+P000552,Cosco Fitness Model 52,93.46,304,True
+P000553,Nivia Fitness Model 53,585.77,591,True
+P000554,MRF Fitness Model 54,1705.63,701,True
+P000555,Cosco Cricket Model 55,1999.17,755,True
+P000556,Cosco Cricket Model 56,402.46,753,True
+P000557,Nivia Football Model 57,805.35,134,True
+P000558,Cosco Cricket Model 58,1122.93,804,True
+P000559,MRF Cricket Model 59,236.49,466,True
+P000560,SG Fitness Model 60,85.12,387,True
+P000561,Cosco Cricket Model 61,2162.01,37,True
+P000562,Nivia Fitness Model 62,1952.33,767,True
+P000563,MRF Football Model 63,1719.57,198,True
+P000564,Cosco Basketball Model 64,685.64,174,True
+P000565,Nivia Football Model 65,704.38,331,True
+P000566,Cosco Cricket Model 66,644.21,277,True
+P000567,MRF Fitness Model 67,1155.49,163,True
+P000568,Nivia Cricket Model 68,843.89,660,True
+P000569,Nivia Basketball Model 69,850.14,860,True
+P000570,Cosco Football Model 70,815.24,995,True
+P000571,Philips Furniture Model 1,799.16,432,True
+P000572,Philips Lighting Model 2,2420.04,825,True
+P000573,Philips Lighting Model 3,715.13,829,True
+P000574,IKEA Lighting Model 4,2331.52,229,True
+P000575,IKEA Kitchen Model 5,1710.64,588,True
+P000576,Philips Kitchen Model 6,2358.57,239,True
+P000577,IKEA Lighting Model 7,2051.02,839,True
+P000578,Philips Lighting Model 8,365.15,335,True
+P000579,IKEA Lighting Model 9,1793.78,833,True
+P000580,Philips Furniture Model 10,2476.93,515,True
+P000581,Philips Lighting Model 11,1368.23,834,True
+P000582,IKEA Kitchen Model 12,291.23,279,True
+P000583,Philips Kitchen Model 13,432.51,652,True
+P000584,Philips Kitchen Model 14,2417.68,364,True
+P000585,IKEA Lighting Model 15,46.15,289,True
+P000586,IKEA Kitchen Model 16,1125.52,425,True
+P000587,IKEA Kitchen Model 17,875.51,50,True
+P000588,Philips Furniture Model 18,1051.61,112,True
+P000589,IKEA Kitchen Model 19,883.85,376,True
+P000590,Philips Furniture Model 20,883.77,124,True
+P000591,Philips Kitchen Model 21,810.89,332,True
+P000592,IKEA Kitchen Model 22,76.0,376,True
+P000593,IKEA Furniture Model 23,2326.2,783,True
+P000594,IKEA Kitchen Model 24,1388.73,363,True
+P000595,Philips Lighting Model 25,594.99,439,True
+P000596,IKEA Furniture Model 26,1608.38,467,True
+P000597,IKEA Furniture Model 27,1134.94,464,True
+P000598,IKEA Furniture Model 28,530.34,795,True
+P000599,IKEA Furniture Model 29,2002.76,574,True
+P000600,Philips Lighting Model 30,508.73,141,True
+P000601,Philips Kitchen Model 31,1328.72,679,True
+P000602,Philips Kitchen Model 32,1536.03,626,True
+P000603,Philips Lighting Model 33,2116.87,657,True
+P000604,Philips Kitchen Model 34,2298.32,629,True
+P000605,IKEA Kitchen Model 35,796.69,269,True
+P000606,IKEA Furniture Model 36,945.79,169,True
+P000607,Philips Lighting Model 37,1499.13,613,True
+P000608,IKEA Lighting Model 38,1226.93,575,True
+P000609,IKEA Kitchen Model 39,1396.17,526,True
+P000610,IKEA Furniture Model 40,800.15,486,True
+P000611,Philips Furniture Model 41,2380.56,521,True
+P000612,Philips Furniture Model 42,2410.29,542,True
+P000613,Philips Lighting Model 43,1718.04,450,True
+P000614,Philips Lighting Model 44,434.78,603,True
+P000615,Philips Furniture Model 45,101.07,255,True
+P000616,IKEA Lighting Model 46,1956.23,604,True
+P000617,IKEA Lighting Model 47,1440.32,299,True
+P000618,Philips Kitchen Model 48,1364.26,799,True
+P000619,Philips Kitchen Model 49,1374.95,460,True
+P000620,IKEA Kitchen Model 50,758.31,58,True
+P000621,Philips Lighting Model 51,2158.25,114,True
+P000622,IKEA Furniture Model 52,540.49,780,True
+P000623,Philips Kitchen Model 53,2155.39,649,True
+P000624,IKEA Lighting Model 54,1548.04,828,True
+P000625,IKEA Furniture Model 55,1433.77,570,True
+P000626,IKEA Kitchen Model 56,822.65,745,True
+P000627,Philips Lighting Model 57,2381.94,551,True
+P000628,IKEA Furniture Model 58,2407.66,829,True
+P000629,Philips Furniture Model 59,2170.27,154,True
+P000630,IKEA Furniture Model 60,382.67,354,True
+P000631,Reebok Yoga Model 1,1233.85,616,True
+P000632,Reebok Gym Equipment Model 2,950.42,102,True
+P000633,Reebok Yoga Model 3,1298.71,309,True
+P000634,Reebok Gym Equipment Model 4,2376.62,360,True
+P000635,Decathlon Yoga Model 5,1832.7,494,True
+P000636,Decathlon Gym Equipment Model 6,1993.27,432,True
+P000637,Decathlon Gym Equipment Model 7,1246.88,355,True
+P000638,Reebok Gym Equipment Model 8,1377.32,158,True
+P000639,Reebok Gym Equipment Model 9,2237.49,805,True
+P000640,Decathlon Yoga Model 10,1572.92,881,True
+P000641,Decathlon Yoga Model 11,2324.98,186,True
+P000642,Decathlon Gym Equipment Model 12,2479.75,463,True
+P000643,Reebok Yoga Model 13,414.25,980,True
+P000644,Decathlon Gym Equipment Model 14,1643.37,281,True
+P000645,Decathlon Gym Equipment Model 15,148.42,665,True
+P000646,Reebok Yoga Model 16,1645.59,745,True
+P000647,Decathlon Yoga Model 17,1202.47,160,True
+P000648,Reebok Yoga Model 18,43.02,737,True
+P000649,Reebok Yoga Model 19,1741.19,514,True
+P000650,Reebok Yoga Model 20,241.53,850,True
+P000651,Reebok Yoga Model 21,931.54,331,True
+P000652,Decathlon Gym Equipment Model 22,1611.1,718,True
+P000653,Decathlon Yoga Model 23,1533.58,193,True
+P000654,Decathlon Gym Equipment Model 24,1577.63,180,True
+P000655,Decathlon Gym Equipment Model 25,234.98,127,True
+P000656,Reebok Yoga Model 26,891.8,464,True
+P000657,Decathlon Yoga Model 27,706.87,111,True
+P000658,Decathlon Gym Equipment Model 28,2122.76,699,True
+P000659,Decathlon Gym Equipment Model 29,1304.01,546,True
+P000660,Reebok Gym Equipment Model 30,1622.49,827,True
+P000661,Reebok Yoga Model 31,976.99,271,True
+P000662,Decathlon Yoga Model 32,2467.46,981,True
+P000663,Reebok Yoga Model 33,2154.81,607,True
+P000664,Decathlon Gym Equipment Model 34,1911.55,813,True
+P000665,Decathlon Yoga Model 35,54.2,245,True
+P000666,Reebok Yoga Model 36,1276.38,668,True
+P000667,Reebok Gym Equipment Model 37,1760.48,109,True
+P000668,Reebok Yoga Model 38,227.31,105,True
+P000669,Decathlon Yoga Model 39,1350.24,425,True
+P000670,Reebok Yoga Model 40,1752.71,772,True
+P000671,Sony Consoles Model 1,626.3,971,True
+P000672,Microsoft Consoles Model 2,1538.49,81,True
+P000673,Sony Consoles Model 3,51.4,165,True
+P000674,Sony Consoles Model 4,1251.09,380,True
+P000675,Sony Accessories Model 5,942.23,792,True
+P000676,Logitech Accessories Model 6,2218.3,814,True
+P000677,Microsoft Accessories Model 7,694.5,90,True
+P000678,Microsoft Consoles Model 8,1148.88,393,True
+P000679,Logitech Accessories Model 9,433.86,186,True
+P000680,Logitech Consoles Model 10,1691.81,143,True
+P000681,Sony Consoles Model 11,2149.54,37,True
+P000682,Microsoft Consoles Model 12,922.65,967,True
+P000683,Sony Consoles Model 13,1391.09,960,True
+P000684,Sony Accessories Model 14,818.06,451,True
+P000685,Microsoft Accessories Model 15,2068.46,610,True
+P000686,Logitech Consoles Model 16,1689.84,78,True
+P000687,Logitech Consoles Model 17,2453.9,435,True
+P000688,Microsoft Accessories Model 18,1938.34,343,True
+P000689,Logitech Consoles Model 19,1152.72,402,True
+P000690,Logitech Accessories Model 20,1965.57,782,True
+P000691,Microsoft Consoles Model 21,933.31,530,True
+P000692,Logitech Consoles Model 22,2253.09,803,True
+P000693,Sony Consoles Model 23,35.81,444,True
+P000694,Logitech Consoles Model 24,879.12,884,True
+P000695,Microsoft Consoles Model 25,23.62,698,True
+P000696,Sony Accessories Model 26,528.87,268,True
+P000697,Sony Accessories Model 27,2431.94,170,True
+P000698,Sony Accessories Model 28,128.86,262,True
+P000699,Logitech Accessories Model 29,2241.02,494,True
+P000700,Logitech Consoles Model 30,257.02,161,True
+P000701,Penguin Business Model 1,1487.89,88,True
+P000702,Penguin Fiction Model 2,607.18,292,True
+P000703,HarperCollins Business Model 3,1757.79,778,True
+P000704,HarperCollins Business Model 4,694.44,101,True
+P000705,Penguin Technology Model 5,405.41,193,True
+P000706,HarperCollins Business Model 6,1028.14,573,True
+P000707,HarperCollins Technology Model 7,784.59,296,True
+P000708,Penguin Technology Model 8,410.88,727,True
+P000709,Penguin Fiction Model 9,553.24,902,True
+P000710,Penguin Technology Model 10,1783.66,389,True
+P000711,Penguin Fiction Model 11,1699.4,291,True
+P000712,Penguin Technology Model 12,2381.19,900,True
+P000713,Penguin Fiction Model 13,254.91,129,True
+P000714,Penguin Technology Model 14,49.64,875,True
+P000715,Penguin Technology Model 15,511.36,435,True
+P000716,Penguin Fiction Model 16,1464.15,290,True
+P000717,Penguin Technology Model 17,2492.95,227,True
+P000718,Penguin Business Model 18,248.1,892,True
+P000719,Penguin Business Model 19,125.88,497,True
+P000720,HarperCollins Technology Model 20,2057.77,429,True
+P000721,HarperCollins Technology Model 21,1714.36,201,True
+P000722,Penguin Technology Model 22,701.94,481,True
+P000723,Penguin Technology Model 23,1625.24,535,True
+P000724,HarperCollins Fiction Model 24,171.22,311,True
+P000725,HarperCollins Technology Model 25,514.65,930,True
+P000726,Google Smartphones Model 1,2485.33,581,True
+P000727,Samsung Smartphones Model 2,1959.14,392,True
+P000728,Samsung Tablets Model 3,2283.43,539,True
+P000729,Samsung Tablets Model 4,465.93,351,True
+P000730,Apple Smartphones Model 5,2241.49,822,True
+P000731,Samsung Smartphones Model 6,1332.98,810,True
+P000732,Apple Smartphones Model 7,268.32,697,True
+P000733,Google Tablets Model 8,2044.38,964,True
+P000734,Apple Smartphones Model 9,1447.71,841,True
+P000735,Apple Tablets Model 10,456.72,631,True
+P000736,Google Tablets Model 11,89.94,742,True
+P000737,Google Smartphones Model 12,2371.94,881,True
+P000738,Google Tablets Model 13,786.44,527,True
+P000739,Apple Smartphones Model 14,596.9,249,True
+P000740,Apple Tablets Model 15,842.69,653,True
+P000741,Samsung Smartphones Model 16,1798.0,965,True
+P000742,Apple Tablets Model 17,74.33,625,True
+P000743,Apple Smartphones Model 18,2119.26,906,True
+P000744,Samsung Smartphones Model 19,1767.24,703,True
+P000745,Samsung Smartphones Model 20,768.37,164,True
+P000746,Google Tablets Model 21,2402.43,689,True
+P000747,Google Smartphones Model 22,2422.47,735,True
+P000748,Apple Tablets Model 23,1670.51,859,True
+P000749,Samsung Tablets Model 24,1840.3,326,True
+P000750,Google Smartphones Model 25,24.45,743,True
